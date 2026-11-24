@@ -1,5 +1,3 @@
-# Plan and progress
-
 > **TL;DR**
 > - Write down what your text must reach: **a goal, targets, sections and points**.
 > - The **Plan** tab (Cmd/Ctrl+4) shows how far you are: % done, days left, words per day.

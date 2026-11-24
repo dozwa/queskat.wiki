@@ -1,5 +1,3 @@
-# Limits and known issues
-
 > **TL;DR**
 > - This is an **alpha**: expect rough edges and keep copies of your work.
 > - No model has been tested for the assist-only rules yet, so all show **"untested model"**.

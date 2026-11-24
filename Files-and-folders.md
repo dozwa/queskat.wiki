@@ -1,5 +1,3 @@
-# Files and folders
-
 > **TL;DR**
 > - Your document is a normal `.md` file. **The editor never writes anything else into it.**
 > - The AI log lives in a hidden folder **`.cowriting`** next to your document.

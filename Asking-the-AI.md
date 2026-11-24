@@ -1,5 +1,3 @@
-# Asking the AI
-
 > **TL;DR**
 > - Open the **Ask** tab (Cmd/Ctrl+1). Type a question, or click a **ready-made request**.
 > - The AI reads your document as it is now and answers in the side panel.

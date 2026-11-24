@@ -1,5 +1,3 @@
-# Settings
-
 > **TL;DR**
 > - **Settings…** (top right, or Cmd/Ctrl+,) has seven pages.
 > - You see a look change at once. Click **Save** to keep it, **Cancel** to drop it.

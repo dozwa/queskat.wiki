@@ -1,5 +1,3 @@
-# Classifying answers
-
 > **TL;DR**
 > - Under every answer: **What did you do with this?**
 > - Click one: **✓ used** · **✎ changed** · **✗ not used** · **ℹ info**.

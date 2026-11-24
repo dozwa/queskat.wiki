@@ -1,5 +1,3 @@
-# FAQ
-
 **Can the AI write my thesis?**
 No. It gives feedback, asks and explains. It has no way to change your document. If you ask it to write text, it declines or marks what it wrote as AI text, and that goes into your disclosure.
 

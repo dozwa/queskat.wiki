@@ -1,5 +1,3 @@
-# AI text in your document
-
 > **TL;DR**
 > - The editor notices when text from an AI answer **ends up in your document**: pasted, dropped or typed.
 > - It **logs** it and lists it in your disclosure. Nothing is blocked, nothing is marked in your text.

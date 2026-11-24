@@ -1,5 +1,3 @@
-# Privacy: what is sent where
-
 > **TL;DR**
 > - When you **ask the AI**: your question and your document go to the AI you chose. Nothing else.
 > - With **a model on your computer**: nothing leaves your computer.

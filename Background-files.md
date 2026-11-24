@@ -1,5 +1,3 @@
-# Background files
-
 > **TL;DR**
 > - Give the AI **your own reference material**: wording rules, a glossary, the methods, a style sheet.
 > - Experts tab → **Background files** → **Link a file…**

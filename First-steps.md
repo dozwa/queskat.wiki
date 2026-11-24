@@ -1,5 +1,3 @@
-# First steps
-
 > **TL;DR**
 > - Click **Open a markdown file…** or **New document…**.
 > - Your text is on the left. The AI answers on the right, in the side panel.

@@ -1,5 +1,3 @@
-# Languages
-
 > **TL;DR**
 > - The editor speaks **English** and **German**.
 > - **Settings… → Language** has four choices, and they need not agree.

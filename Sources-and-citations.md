@@ -1,5 +1,3 @@
-# Sources and citations
-
 > **TL;DR**
 > - Cite with a key in square brackets: `[@smith2020]`. The **Citation** button writes it.
 > - Use **Zotero** (with Better BibTeX), or a bibliography file (BibTeX, CSL JSON, RIS, PubMed).

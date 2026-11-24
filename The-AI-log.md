@@ -1,5 +1,3 @@
-# The AI log
-
 > **TL;DR**
 > - **Every** question to the AI and **every** answer is logged automatically.
 > - The **Log** tab (Cmd/Ctrl+6) lists them, with what you did with each.

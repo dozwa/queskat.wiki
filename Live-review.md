@@ -1,5 +1,3 @@
-# Live review
-
 > **TL;DR**
 > - Experts **read along while you write** and leave short hints.
 > - Open the **Live review** tab (Cmd/Ctrl+3) and tick **Live review** to turn it on. It is **off** until you do.

@@ -1,5 +1,3 @@
-# Your own experts
-
 > **TL;DR**
 > - **New expert…** (bottom of the Experts tab) adds a reviewer for **your** field.
 > - **Prompt** on any card lets you **reword** what an expert is told.

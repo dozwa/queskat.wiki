@@ -1,5 +1,3 @@
-# Writing markdown
-
 > **TL;DR**
 > - Markdown is **plain text with a few marks**: `#` for a heading, `**bold**`, `- ` for a list.
 > - You don't have to learn it: the **buttons above the text** write the marks for you.

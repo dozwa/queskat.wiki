@@ -1,5 +1,3 @@
-# Setting up the AI
-
 > **TL;DR**
 > - At the first start the editor asks **"Set up the AI"**. You can also do it later in **Settings… → The AI**.
 > - Choose one of four kinds. The simplest: **Claude, with an Anthropic API key**.

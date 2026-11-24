@@ -1,5 +1,3 @@
-# Experts
-
 > **TL;DR**
 > - Experts are **reviewers with a point of view**, for example a strict *Reviewer #2*.
 > - Open the **Experts** tab (Cmd/Ctrl+2). Click **Ask for a review** on anyone.

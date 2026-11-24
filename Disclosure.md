@@ -1,5 +1,3 @@
-# Disclosure
-
 > **TL;DR**
 > - Click **Disclosure…** in the top bar, then **Write the disclosure**.
 > - You get a ready **register of your AI use**: what for, which model, how often, what you did with it.

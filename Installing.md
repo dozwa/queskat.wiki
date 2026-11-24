@@ -1,5 +1,3 @@
-# Installing
-
 > **TL;DR**
 > - Download the installer for your computer from the [Releases page](https://github.com/dozwa/cowriting-editor/releases).
 > - **Mac:** open the `.dmg`, drag the app into *Applications*.

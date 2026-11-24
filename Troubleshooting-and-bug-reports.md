@@ -1,5 +1,3 @@
-# Troubleshooting and bug reports
-
 > **TL;DR**
 > - Look up your problem in the table below.
 > - Still stuck? Click the red **Report a bug** button (top right).

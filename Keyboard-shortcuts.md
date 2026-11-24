@@ -1,5 +1,3 @@
-# Keyboard shortcuts
-
 > **TL;DR**
 > - **Mod** = **Cmd** on a Mac, **Ctrl** on Windows and Linux.
 > - Most used: **Mod+S** save · **Mod+J** ask · **Mod+1 … 6** side panel tabs.

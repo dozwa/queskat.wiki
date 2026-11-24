@@ -1,5 +1,3 @@
-# Exporting to PDF and Word
-
 > **TL;DR**
 > - Click **Export…** (Cmd/Ctrl+E). Choose **PDF** or **Word**, then **Export**.
 > - Citations like `[@smith2020]` become a proper reference list.

@@ -1,5 +1,3 @@
-# Briefing the experts
-
 > **TL;DR**
 > - Experts give better feedback when they know **what you are writing and for whom**.
 > - **About this document** (Experts tab, top): one briefing that **every** expert reads.
