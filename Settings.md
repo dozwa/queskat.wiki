@@ -1,0 +1,54 @@
+# Settings
+
+> **TL;DR**
+> - **Settings…** (top right, or Cmd/Ctrl+,) has seven pages.
+> - You see a look change at once. Click **Save** to keep it, **Cancel** to drop it.
+> - **Only for *your-file*.md** (on three pages) makes a setting hold for one document.
+> - **Everything but the AI back to standard** resets the rest.
+
+![The look settings](images/settings-look.png)
+
+## The seven pages
+
+| Page | What you set | More |
+|---|---|---|
+| **The AI** | Provider, key, model, longest answer | [[Setting up the AI|Setting-up-the-AI]] |
+| **Live review** | Pause, time between reviews, reviews an hour | [[Live review|Live-review]] |
+| **Text and look** | Light or dark, typeface and size of your text, line length, size of buttons and panels, spelling marks | below |
+| **Files** | Start folder for documents, folder for exports, saving by itself, reopening the last document | below |
+| **Language** | Four languages | [[Languages|Languages]] |
+| **Shortcuts** | Keys for what you do often | [[Keyboard shortcuts|Keyboard-shortcuts]] |
+| **About** | Version, where things are kept, what is sent, tour, feedback, technical log | [[Privacy|Privacy-and-what-is-sent-where]] |
+
+## Text and look
+- **Light or dark**: as the system, light or dark.
+- **Typeface of your text**: Literata (book serif), Hanken Grotesk (sans serif), a serif of your computer, monospace, or any font installed on your computer by name.
+- **Size of your text**: 13 to 28 pixels (standard 18).
+- **Length of a line**: narrow (~60 letters), standard (~75) or wide (~90).
+- **Size of buttons and panels**: small, standard, large, larger. Your text keeps its own size.
+- **Underline spelling mistakes**.
+
+This only changes what you see while writing. The exported PDF or Word file has its own typeface.
+
+## Files
+- **Folder for documents**: where **Open…** and **New…** start.
+- **Folder for exports to PDF and Word**: without it, exports go next to the document.
+- **Saving**: only when you save, or by itself after 2 seconds to 10 minutes without typing.
+- **Open the last document again when the editor starts**.
+
+## Only for one document
+On **The AI**, **Live review** and **Language** you can tick **Only for *your-file*.md**. Then that document keeps its own choice, for example a local model for a confidential project and Claude for everything else.
+
+## Good to know
+- Look and shortcuts are the same for all documents.
+- All settings live in one file, `settings.json`. **About** shows the folder (**Show the folder**).
+
+<details>
+<summary>For the technically curious</summary>
+
+- The settings file is `settings.json` in the app's configuration folder. Values edited by hand are kept within the allowed ranges.
+- Start the editor with `COWRITING_SETTINGS=/some/folder` to keep settings in another folder (for trials).
+- Per-document settings are kept in `projects/<file name>-<fingerprint>/` next to `settings.json`.
+</details>
+
+**See also:** [[Keyboard shortcuts|Keyboard-shortcuts]] · [[Languages|Languages]]

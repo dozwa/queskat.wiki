@@ -1,0 +1,54 @@
+# Files and folders
+
+> **TL;DR**
+> - Your document is a normal `.md` file. **The editor never writes anything else into it.**
+> - The AI log lives in a hidden folder **`.cowriting`** next to your document.
+> - Rename or move with **Move…** in the editor, and the log goes along.
+> - To back up: copy your document **together with** its `.cowriting` folder.
+
+## What lies where
+
+```
+My thesis/
+├── thesis.md                ← your text
+├── refs.bib                 ← your bibliography (if you have one)
+└── .cowriting/              ← hidden
+    └── thesis.md/
+        ├── ai-log/          ← every question and answer
+        ├── snapshots/       ← your document as it was at each question
+        ├── notes/           ← the only place the AI may write
+        └── disclosure/      ← the disclosures you wrote
+```
+
+The folder appears the first time you ask the AI. Your **experts, briefs, plan and linked files** are kept in the editor's own settings folder (see Settings… → About), one folder per document.
+
+## Seeing hidden folders
+- **Mac Finder:** press **Cmd+Shift+.** (dot)
+- **Windows Explorer:** View → Show → **Hidden items**
+- Or click **Show in its folder** in the disclosure dialog.
+
+## Rename or move a document
+
+| How | What happens |
+|---|---|
+| **Move…** in the editor | Document and log move together. Best way. |
+| Moving the whole folder (with `.cowriting`) | Fine. Everything follows. |
+| Renaming the file outside the editor, same folder | When you open it, the editor asks: *"Is this that document, renamed?"* Click **Yes, continue its log**. |
+| Moving only the file to another folder | The log stays behind. Move the file back, or move `.cowriting/<name>/` along by hand. |
+
+The editor **never** attaches a log by itself. It always asks.
+
+## Good to know
+- **Back up** the `.cowriting` folder. Without it your disclosure cannot be rebuilt.
+- **Git or cloud folders:** the log contains your questions and the AI's answers. Decide whether you want that shared.
+- Synced folders (Dropbox, OneDrive) can make conflict copies if you write on two computers at once.
+
+<details>
+<summary>For the technically curious</summary>
+
+- The log is JSON Lines, one file per month: `ai-log/YYYY-MM.jsonl`. It uses the same format as the CoWriting plugin for Claude Code.
+- Also in the sidecar: `doc.json` (to recognise a renamed document), `place.json`, `check.json` (last plan check), `verify.json` (last reference check), `export/references.json`.
+- Per-document settings: `projects/<file>-<fingerprint>/` next to `settings.json`, with `party.md` (briefs), `party/<id>.md` (your experts), `prompts/<id>.md` (reworded experts), `scope.md` (the plan), `project.json` (linked files, per-document settings), `linked/` (text read from Word and PDF files).
+</details>
+
+**See also:** [[The AI log|The-AI-log]] · [[Privacy|Privacy-and-what-is-sent-where]]
