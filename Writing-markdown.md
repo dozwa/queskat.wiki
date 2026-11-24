@@ -21,7 +21,7 @@
 | Link | `[text](https://address)` | Cmd+K |
 | Picture | `![description](file.png)` | – |
 | Table | `\| Column \| Column \|` | – |
-| `[@]` Citation | `[@key]` → [[Sources and citations|Sources-and-citations]] | Cmd+Shift+K |
+| `[@]` Citation | `[@key]` → [Sources and citations](Sources-and-citations) | Cmd+Shift+K |
 | a¹ Footnote | `^[note]` | Cmd+Alt+F |
 
 Select text first and the button puts the marks around it. With nothing selected it writes an example for you to type over.

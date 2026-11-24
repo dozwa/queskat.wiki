@@ -36,11 +36,11 @@ Or, in the **Ask** tab, choose the expert under **Who to ask** and type your own
 
 | What | Where | Page |
 |---|---|---|
-| Tell **all** experts about your document | **About this document** | [[Briefing the experts|Briefing-the-experts]] |
-| Tell **one** expert what to look for | **Brief** on their card | [[Briefing the experts|Briefing-the-experts]] |
-| Change how an expert thinks | **Prompt** on their card | [[Your own experts|Your-own-experts]] |
-| Add an expert for your field | **New expert…** at the bottom | [[Your own experts|Your-own-experts]] |
-| Give them a glossary or style sheet | **Background files** / **Files** | [[Background files|Background-files]] |
+| Tell **all** experts about your document | **About this document** | [Briefing the experts](Briefing-the-experts) |
+| Tell **one** expert what to look for | **Brief** on their card | [Briefing the experts](Briefing-the-experts) |
+| Change how an expert thinks | **Prompt** on their card | [Your own experts](Your-own-experts) |
+| Add an expert for your field | **New expert…** at the bottom | [Your own experts](Your-own-experts) |
+| Give them a glossary or style sheet | **Background files** / **Files** | [Background files](Background-files) |
 
 ## Good to know
 - Every expert works under the same rules: **hints and questions, never text for your manuscript**.

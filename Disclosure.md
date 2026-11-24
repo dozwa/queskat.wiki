@@ -24,8 +24,8 @@
 |---|---|
 | Summary table | Purpose · tool and model · how many requests, when · what you did (used / changed / not used) |
 | Example prompts | A few of your questions per purpose |
-| Text formulated by the AI | Passages from AI answers that entered your text → [[AI text in your document|AI-text-in-your-document]] |
-| AI use outside the editor | What you stated yourself → [[The AI log|The-AI-log]] |
+| Text formulated by the AI | Passages from AI answers that entered your text → [AI text in your document](AI-text-in-your-document) |
+| AI use outside the editor | What you stated yourself → [The AI log](The-AI-log) |
 | Refused write attempts | Anything the AI tried to write where it may not |
 | Closing note | You bear full responsibility for content, sources and wording |
 

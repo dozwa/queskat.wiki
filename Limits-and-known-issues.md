@@ -17,7 +17,7 @@
 |---|---|
 | **Untested models** | Whether a model *behaves* (declines to ghostwrite, invents no references) depends on the model. Not one is tested yet. Read answers critically. |
 | **Models without tools** | Some small local models get your whole document with each question and cannot write notes. |
-| **Other AI tools** | Text from ChatGPT, DeepL and the like cannot be detected. State that use yourself → [[The AI log|The-AI-log]]. |
+| **Other AI tools** | Text from ChatGPT, DeepL and the like cannot be detected. State that use yourself → [The AI log](The-AI-log). |
 | **Personal data** | The editor does not check your text or questions for personal data. |
 | **Claude Code** | Anthropic's terms do not clearly say whether another app may start Claude Code under a Pro or Max subscription. The editor never reads or stores the sign-in, but if you want certainty, use an API key. |
 

@@ -15,7 +15,7 @@
 | # | Part | What you do there |
 |---|---|---|
 | 1 | **Top bar** | Open, New, Save, **Move…** (rename), word count, **Export…**, **Disclosure…**, **Settings…**, **Report a bug** |
-| 2 | **Markdown buttons** | Headings, bold, lists, links, citations… → [[Writing markdown|Writing-markdown]] |
+| 2 | **Markdown buttons** | Headings, bold, lists, links, citations… → [Writing markdown](Writing-markdown) |
 | 3 | **Your text** | Write. Only you can change it. |
 | 4 | **Side panel tabs** | **Ask**, **Experts**, **Live review**, **Plan**, **Sources**, **Log** |
 | 5 | **The AI's answer** | Read it, then mark what you did with it |

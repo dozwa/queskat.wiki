@@ -12,13 +12,13 @@
 
 | Page | What you set | More |
 |---|---|---|
-| **The AI** | Provider, key, model, longest answer | [[Setting up the AI|Setting-up-the-AI]] |
-| **Live review** | Pause, time between reviews, reviews an hour | [[Live review|Live-review]] |
+| **The AI** | Provider, key, model, longest answer | [Setting up the AI](Setting-up-the-AI) |
+| **Live review** | Pause, time between reviews, reviews an hour | [Live review](Live-review) |
 | **Text and look** | Light or dark, typeface and size of your text, line length, size of buttons and panels, spelling marks | below |
 | **Files** | Start folder for documents, folder for exports, saving by itself, reopening the last document | below |
-| **Language** | Four languages | [[Languages|Languages]] |
-| **Shortcuts** | Keys for what you do often | [[Keyboard shortcuts|Keyboard-shortcuts]] |
-| **About** | Version, where things are kept, what is sent, tour, feedback, technical log | [[Privacy|Privacy-and-what-is-sent-where]] |
+| **Language** | Four languages | [Languages](Languages) |
+| **Shortcuts** | Keys for what you do often | [Keyboard shortcuts](Keyboard-shortcuts) |
+| **About** | Version, where things are kept, what is sent, tour, feedback, technical log | [Privacy](Privacy-and-what-is-sent-where) |
 
 ## Text and look
 - **Light or dark**: as the system, light or dark.

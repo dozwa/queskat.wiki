@@ -22,18 +22,18 @@ flowchart LR
 
 | I want to… | Go to |
 |---|---|
-| Install the editor | [[Installing|Installing]] |
-| Connect an AI (Claude, a model on my computer…) | [[Setting up the AI|Setting-up-the-AI]] |
-| Find my way around the window | [[First steps|First-steps]] |
-| Get feedback on my text | [[Asking the AI|Asking-the-AI]] |
-| Have expert reviewers look at it | [[Experts|Experts]] |
-| Get hints while I write | [[Live review|Live-review]] |
-| Keep track of words, sections and deadline | [[Plan and progress|Plan-and-progress]] |
-| Cite and check references | [[Sources and citations|Sources-and-citations]] |
-| Make a PDF or Word file | [[Exporting to PDF and Word|Exporting-to-PDF-and-Word]] |
-| State my AI use for a thesis or paper | [[Disclosure|Disclosure]] |
-| Make the experts fit my field | [[Briefing the experts|Briefing-the-experts]], [[Your own experts|Your-own-experts]] |
-| Change the look, language or keys | [[Settings|Settings]] |
+| Install the editor | [Installing](Installing) |
+| Connect an AI (Claude, a model on my computer…) | [Setting up the AI](Setting-up-the-AI) |
+| Find my way around the window | [First steps](First-steps) |
+| Get feedback on my text | [Asking the AI](Asking-the-AI) |
+| Have expert reviewers look at it | [Experts](Experts) |
+| Get hints while I write | [Live review](Live-review) |
+| Keep track of words, sections and deadline | [Plan and progress](Plan-and-progress) |
+| Cite and check references | [Sources and citations](Sources-and-citations) |
+| Make a PDF or Word file | [Exporting to PDF and Word](Exporting-to-PDF-and-Word) |
+| State my AI use for a thesis or paper | [Disclosure](Disclosure) |
+| Make the experts fit my field | [Briefing the experts](Briefing-the-experts), [Your own experts](Your-own-experts) |
+| Change the look, language or keys | [Settings](Settings) |
 
 ## Three promises
 

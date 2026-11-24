@@ -25,7 +25,7 @@ Keys found nowhere are listed after the export and stay in the text as you typed
 
 | What | How |
 |---|---|
-| **Reference style** (APA, Vancouver…) | Sources tab → **Choose a style file** → [[Sources and citations|Sources-and-citations]] |
+| **Reference style** (APA, Vancouver…) | Sources tab → **Choose a style file** → [Sources and citations](Sources-and-citations) |
 | **Title, author** | Front matter at the top of your document: `title:` and `author:` |
 | **Your own LaTeX** | If a LaTeX (TeX Live, MacTeX, MiKTeX…) is installed, choose it under **Typeset with**. The editor remembers it |
 | **Where exports go** | Settings… → Files → **Folder for exports to PDF and Word**. Without it, exports land next to your document |
