@@ -20,7 +20,7 @@
 | **Claude Code** | Anthropic's terms do not clearly say whether another app may start Claude Code under a Pro or Max subscription. The editor never reads or stores the sign-in, but if you want certainty, use an API key. |
 
 ## Known gaps in 0.1.0
-- **No automatic updates.** Download new versions from the [Releases page](https://github.com/dozwa/cowriting-editor/releases).
+- **No automatic updates.** Download new versions from the [Releases page](https://github.com/dozwa/queskat/releases).
 - **Windows** installer is not signed: SmartScreen warns once.
 - **Mac:** Apple chips only (no Intel build yet).
 - **Language:** some messages and the system menu are English only.

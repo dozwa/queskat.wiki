@@ -1,1 +1,1 @@
-Written for **CoWriting Editor alpha 0.1.0** · [Download](https://github.com/dozwa/cowriting-editor/releases) · Something wrong on this page? [[Tell us|Troubleshooting-and-bug-reports]]
+Written for **alpha 0.1.0** (then named CoWriting Editor; now QuesKat) · [Download](https://github.com/dozwa/queskat/releases) · Something wrong on this page? [[Tell us|Troubleshooting-and-bug-reports]]

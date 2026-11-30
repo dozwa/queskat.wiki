@@ -29,6 +29,6 @@ The editor can ask whether it may tell its maker that it is used: a sign of use 
 - **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.
 - Your **AI log** contains your questions and the answers. It stays next to your document. Think about it before you share that folder.
 - The editor does **not** check your text or prompts for personal data. Don't paste patient names into a question to a cloud AI.
-- Full privacy statement: [PRIVACY.md](https://github.com/dozwa/cowriting-editor/blob/main/docs/PRIVACY.md) · [DATENSCHUTZ.md](https://github.com/dozwa/cowriting-editor/blob/main/docs/DATENSCHUTZ.md)
+- Full privacy statement: [PRIVACY.md](https://github.com/dozwa/queskat/blob/main/docs/PRIVACY.md) · [DATENSCHUTZ.md](https://github.com/dozwa/queskat/blob/main/docs/DATENSCHUTZ.md)
 
 **See also:** [[Setting up the AI|Setting-up-the-AI]] · [[Files and folders|Files-and-folders]]

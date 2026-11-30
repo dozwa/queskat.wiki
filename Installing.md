@@ -1,5 +1,5 @@
 > **TL;DR**
-> - Download the installer for your computer from the [Releases page](https://github.com/dozwa/cowriting-editor/releases).
+> - Download the installer for your computer from the [Releases page](https://github.com/dozwa/queskat/releases).
 > - **Mac:** open the `.dmg`, drag the app into *Applications*.
 > - **Windows:** run the `-setup.exe`. Windows warns once → **More info** → **Run anyway**.
 > - **Linux:** use the `.AppImage` or the `.deb`.
