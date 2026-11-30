@@ -19,7 +19,7 @@
 | 5 | **The AI's answer** | Read it, then mark what you did with it |
 | 6 | **Footer** | The AI in use, view switches (**Line numbers**, **Source**, **Calm**), how many AI inputs are logged |
 
-> **From the next alpha on**, the side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**. Alpha 0.1.0 shows all its tabs.
+> The side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**.
 
 ## Your first ten minutes
 1. **Open** a document (or start a **New** one).
@@ -31,7 +31,7 @@
 ## What is a "document" here?
 One **markdown file** (`.md`), anywhere on your computer. Markdown is plain text with a few marks for headings, lists and so on. → [[Writing markdown|Writing-markdown]]
 
-The editor keeps the AI log in a hidden folder **`.cowriting`** next to your file. → [[Files and folders|Files-and-folders]]
+The editor keeps the AI log in a hidden folder **`.queskat`** next to your file. → [[Files and folders|Files-and-folders]]
 
 ![The tour's first card](images/tour.png)
 

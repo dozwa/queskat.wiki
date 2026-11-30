@@ -16,7 +16,7 @@
 | **Export: "A PDF needs a program that typesets it"** | Choose **Typst** under **Typeset with**. Word export always works. |
 | **Export: "pandoc was not found"** | The installation is incomplete. Reinstall the editor. |
 | **Citation keys stay as `[@key]` in the PDF** | The key is not in Zotero or your bibliography file. The Sources tab lists missing keys. |
-| **I can't find the `.cowriting` folder** | It is hidden → [Files and folders](Files-and-folders). |
+| **I can't find the `.queskat` folder** | It is hidden → [Files and folders](Files-and-folders). |
 | **The log is gone after renaming** | Open the file again; the editor offers to continue the old log. Next time use **Move…**. |
 | **Live review says "paused"** | The hourly limit is reached. It continues later, or raise it in Settings… → Live review. |
 

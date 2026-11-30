@@ -25,7 +25,7 @@
 - **Length of a line**: narrow (~60 letters), standard (~75) or wide (~90).
 - **Size of buttons and panels**: small, standard, large, larger. Your text keeps its own size.
 - **Underline spelling mistakes**.
-- **Tabs of the side panel** (from the next alpha on): which tabs are in the row. As standard **Ask**, **Experts**, **Sources** and **Log**; tick **Live review**, **Plan** or **Project** to add them. A tab you untick only leaves the row: what it holds stays, and its shortcut still opens it. **Ask** is always there.
+- **Tabs of the side panel**: which tabs are in the row. As standard **Ask**, **Experts**, **Sources** and **Log**; tick **Live review**, **Plan** or **Project** to add them. A tab you untick only leaves the row: what it holds stays, and its shortcut still opens it. **Ask** is always there.
 
 This only changes what you see while writing. The exported PDF or Word file has its own typeface.
 
@@ -46,7 +46,7 @@ On **The AI**, **Live review** and **Language** you can tick **Only for *your-fi
 <summary>For the technically curious</summary>
 
 - The settings file is `settings.json` in the app's configuration folder. Values edited by hand are kept within the allowed ranges.
-- Start the editor with `COWRITING_SETTINGS=/some/folder` to keep settings in another folder (for trials).
+- Start the editor with `QUESKAT_SETTINGS=/some/folder` to keep settings in another folder (for trials).
 - Per-document settings are kept in `projects/<file name>-<fingerprint>/` next to `settings.json`.
 </details>
 

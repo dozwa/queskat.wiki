@@ -21,7 +21,7 @@
 ### Mac
 1. Download the `.dmg` file.
 2. Double-click it. A window opens.
-3. Drag **CoWriting Editor** onto the **Applications** folder.
+3. Drag **QuesKat** onto the **Applications** folder.
 4. Start it from *Applications* or Launchpad.
 
 ### Windows
@@ -31,9 +31,10 @@
 
 ### Linux
 - **AppImage:** make it executable (right-click → *Properties* → *Allow executing*), then double-click it.
-- **deb:** `sudo apt install ./CoWriting.Editor_…_amd64.deb`
+- **deb:** `sudo apt install ./QuesKat_…_amd64.deb`
 
 ## Good to know
-- **No automatic updates yet.** To update, download the new version and install it over the old one. Your documents, logs and settings stay.
+- **Updates:** at start the editor looks whether a newer version is out and tells you (switch it off under Settings… → About). It does not install it itself yet: download the new version and install it over the old one. Your documents, logs and settings stay.
+- **Coming from CoWriting Editor 0.1.0?** QuesKat is installed as a new app beside it. At its first start it copies your settings and keys over; each document's `.cowriting` folder is copied to `.queskat` when you open it. Nothing old is changed, so you can remove CoWriting Editor once everything is there.
 - The installer is about 80 MB, because it brings **pandoc** and **Typst** along for the export.
 - Next step: [[Setting up the AI|Setting-up-the-AI]].

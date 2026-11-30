@@ -2,10 +2,8 @@
 
 <p align="center"><img src="images/queskat-logo.png" alt="QuesKat – Assisted Editor" width="380"></p>
 
-> **New name.** This app was called **CoWriting Editor** until November 2026. The released alpha 0.1.0
-> still carries the old name, and so do this guide's screenshots and folder names (`.cowriting`).
-> The next alpha is the first called QuesKat; it takes over everything you have, and this guide
-> follows it then.
+> **New name.** This app was called **CoWriting Editor** up to alpha 0.1.0. QuesKat 0.2.1 takes over
+> everything an earlier version kept (it copies, never moves). Some screenshots still show the old name.
 
 > **TL;DR**
 > - A writing app for researchers. **You write. The AI reads along and comments.**
@@ -13,7 +11,7 @@
 > - Everything it says is written to a log. The log becomes your **disclosure of AI use**.
 > - New here? Go to [[Installing|Installing]], then [[First steps|First-steps]].
 
-![The editor (alpha 0.1.0, still named CoWriting Editor) with a document and an AI answer](images/window-parts.png)
+![The editor (some screenshots still show the old name, CoWriting Editor) with a document and an AI answer](images/window-parts.png)
 
 ## How it works
 
@@ -49,4 +47,4 @@ flowchart LR
 3. **Honest disclosure.** The editor writes the statement of your AI use from that log.
 
 > [!NOTE]
-> This is an **alpha** (version 0.1.0): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
+> This is an **alpha** (version 0.2.1): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].

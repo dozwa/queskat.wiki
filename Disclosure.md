@@ -31,10 +31,10 @@ A short example of the table:
 
 | Purpose | Tool / model | Extent | Use |
 |---|---|---|---|
-| Feedback and critique of own text | CoWriting Editor 0.1.0; gemma3:4b | 1 request | adapted: 1 |
+| Feedback and critique of own text | QuesKat 0.2.1; gemma3:4b | 1 request | adapted: 1 |
 
 ## Good to know
-- The files are written into the hidden `.cowriting` folder next to your document. **Show in its folder** takes you there.
+- The files are written into the hidden `.queskat` folder next to your document. **Show in its folder** takes you there.
 - The **disclosure language** can be preset in Settings… → Language.
 - The button is greyed out (*"Nothing to disclose yet"*) until you have asked the AI at least once.
 - This is a **draft for you**. Rules differ between universities, journals and funders. Read it and adapt it.

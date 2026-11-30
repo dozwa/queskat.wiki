@@ -1,5 +1,3 @@
-> **From the next alpha on.** Alpha 0.1.0 has one document per project; this page describes what comes with the next alpha.
-
 > **TL;DR**
 > - A thesis or a book can be **several markdown files**, one per chapter, in one project.
 > - **Project** tab → **Make a project of several files…**. The open document becomes the first file.

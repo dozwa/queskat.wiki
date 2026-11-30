@@ -1,8 +1,8 @@
 > **TL;DR**
 > - Your document is a normal `.md` file. **The editor never writes anything else into it.**
-> - The AI log lives in a hidden folder **`.cowriting`** next to your document.
+> - The AI log lives in a hidden folder **`.queskat`** next to your document.
 > - Rename or move with **Move…** in the editor, and the log goes along.
-> - To back up: copy your document **together with** its `.cowriting` folder.
+> - To back up: copy your document **together with** its `.queskat` folder.
 
 ## What lies where
 
@@ -10,7 +10,7 @@
 My thesis/
 ├── thesis.md                ← your text
 ├── refs.bib                 ← your bibliography (if you have one)
-└── .cowriting/              ← hidden
+└── .queskat/              ← hidden
     └── thesis.md/
         ├── ai-log/          ← every question and answer
         ├── snapshots/       ← your document as it was at each question
@@ -18,7 +18,7 @@ My thesis/
         └── disclosure/      ← the disclosures you wrote
 ```
 
-From the next alpha on the folder is called **`.queskat`** (an existing `.cowriting` is copied over, never moved), and it can also hold `external/` (chats and files kept with a statement of outside AI use), `states/` (saved states, see [[Going back to a saved state|Going-back-to-a-saved-state]]) and `marks.json` (hints you ticked off). A picture you copy in goes to `images/` beside the document.
+Up to alpha 0.1.0 (CoWriting Editor) the folder was called `.cowriting`; QuesKat copies it to `.queskat` the first time it opens the document, and changes nothing in the old one. The folder can also hold `external/` (chats and files kept with a statement of outside AI use), `states/` (saved states, see [[Going back to a saved state|Going-back-to-a-saved-state]]) and `marks.json` (hints you ticked off). A picture you copy in goes to `images/` beside the document.
 
 The folder appears the first time you ask the AI. Your **experts, briefs, plan and linked files** are kept in the editor's own settings folder (see Settings… → About), one folder per document.
 
@@ -32,14 +32,14 @@ The folder appears the first time you ask the AI. Your **experts, briefs, plan a
 | How | What happens |
 |---|---|
 | **Move…** in the editor | Document and log move together. Best way. |
-| Moving the whole folder (with `.cowriting`) | Fine. Everything follows. |
+| Moving the whole folder (with `.queskat`) | Fine. Everything follows. |
 | Renaming the file outside the editor, same folder | When you open it, the editor asks: *"Is this that document, renamed?"* Click **Yes, continue its log**. |
-| Moving only the file to another folder | The log stays behind. Move the file back, or move `.cowriting/<name>/` along by hand. |
+| Moving only the file to another folder | The log stays behind. Move the file back, or move `.queskat/<name>/` along by hand. |
 
 The editor **never** attaches a log by itself. It always asks.
 
 ## Good to know
-- **Back up** the `.cowriting` folder. Without it your disclosure cannot be rebuilt.
+- **Back up** the `.queskat` folder. Without it your disclosure cannot be rebuilt.
 - **Git or cloud folders:** the log contains your questions and the AI's answers. Decide whether you want that shared.
 - Synced folders (Dropbox, OneDrive) can make conflict copies if you write on two computers at once.
 

@@ -37,22 +37,22 @@ Select text first and the button puts the marks around it. With nothing selected
 | **Source** | Shows the text exactly as saved, with every mark |
 | **Calm** | Hides the explanations around the controls. Warnings stay |
 
-## Find and replace *(from the next alpha on)*
+## Find and replace
 **Cmd/Ctrl+F** opens a bar over the text. Every match is marked and the bar says which of how many is selected. **Enter** / **Shift+Enter** go on and back (Cmd/Ctrl+G from the text), **Escape** closes it. Options: upper and lower case, whole words, regular expressions. **Replace all** is one step to undo.
 
-## Pictures *(from the next alpha on)*
+## Pictures
 - **Picture** lets you choose a file (PNG, JPEG, GIF, SVG, WebP or PDF) and writes its path as seen from your document.
 - A picture outside the document's folder can be **copied into `images/`** beside the document (you can name that folder, e.g. `figures`), or named where it is. The picture itself is never moved or changed.
 - The size follows the path: `![description](images/plot.png){width=60%}` is the share of the text's width in the export. Leave the braces out for the full width.
 - You can also **drop** a picture on the text, or **paste** one (a screenshot): a pasted picture is saved as `picture-<date>.png` in the pictures folder.
 
-## Comment out *(from the next alpha on)*
+## Comment out
 **Comment out** puts `<!-- -->` around the selection or the line: a sentence you are unsure about, a note to yourself. It stays in the file but is not counted, not exported and skipped by live review. When you ask the AI, it reads comments too, and the log records that.
 
-## Words and characters *(from the next alpha on)*
+## Words and characters
 The top bar counts words and characters (with spaces; a click shows the count without). Front matter, code, comments, citation keys and marks are not counted. **Select text** and the bar counts the selection instead: that is how you check an abstract against its limit.
 
-## Where the export reads differently *(from the next alpha on)*
+## Where the export reads differently
 The editor's view is more lenient than the export (a list right under a line of text, single line breaks). Such places are **underlined with a dashed line** and counted in the status bar. A click on the count lists them with what to write; where an empty line mends it, a button puts it in.
 
 ## Good to know

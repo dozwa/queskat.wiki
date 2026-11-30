@@ -19,14 +19,13 @@
 | **Personal data** | The editor does not check your text or questions for personal data. |
 | **Claude Code** | Anthropic's terms do not clearly say whether another app may start Claude Code under a Pro or Max subscription. The editor never reads or stores the sign-in, but if you want certainty, use an API key. |
 
-## Known gaps in 0.1.0
-- **No automatic updates.** Download new versions from the [Releases page](https://github.com/dozwa/queskat/releases).
+## Known gaps in 0.2.1
+- **No installing from inside the app yet.** The editor tells you of a newer version; download it from the [Releases page](https://github.com/dozwa/queskat/releases).
 - **Windows** installer is not signed: SmartScreen warns once.
 - **Mac:** Apple chips only (no Intel build yet).
 - **Language:** some messages and the system menu are English only.
 - **Moving files outside the editor** can leave the log behind → [[Files and folders|Files-and-folders]].
 - **Linked files:** scanned PDFs cannot be read; only the first 24,000 characters are sent.
-- **Word export:** page layout and fonts are set in Word afterwards.
 - Look and shortcuts are the same for all documents.
 
 Found something else? → [[Troubleshooting and bug reports|Troubleshooting-and-bug-reports]]

@@ -23,7 +23,7 @@ You write here, in markdown, and **export to Word** at the end. → [[Exporting 
 Yes. It is a full markdown editor with plan, sources and export.
 
 **What happens to the log if I delete the document?**
-The `.cowriting` folder stays until you delete it yourself.
+The `.queskat` folder stays until you delete it yourself.
 
 **I used ChatGPT for my R code. Where does that go?**
 Log tab → **State AI use elsewhere…** → [[The AI log|The-AI-log]]

@@ -23,13 +23,13 @@ It **never** contains your text, your questions, the AI's answers, file names, a
 - Turn it off or delete it: **Settings… → About → Technical log**.
 
 ## Usage figures
-The editor can ask whether it may tell its maker that it is used: a sign of use at start, and session figures. **Only with your consent**, and it shows exactly what would be sent. In version 0.1.0 this is **switched off completely**. When it is on, each message is encrypted with a public key built into the editor and padded to a fixed length, so only the maker's server can read it.
+The editor can ask whether it may tell its maker that it is used: a sign of use at start, and session figures. **Only with your consent**, and it shows exactly what would be sent. In version 0.2.1 this is still **switched off completely**. When it is on, each message is encrypted with a public key built into the editor and padded to a fixed length, so only the maker's server can read it.
 
-## Updates *(from the next alpha on)*
-At each start a released version reads one file on GitHub that names the newest version: a plain request to a fixed address, carrying nothing about you, your system or your documents (GitHub sees your internet address, as every server does). Switch it off under **Settings… → About**; **Check for updates…** asks at any time. Nothing is fetched by itself: **Install and restart** fetches the new version from the project's releases and installs it only if it carries the editor's signature for exactly that version. The dev app never checks.
+## Updates
+At each start a released version reads one file on GitHub that names the newest version: a plain request to a fixed address, carrying nothing about you, your system or your documents (GitHub sees your internet address, as every server does). Switch it off under **Settings… → About**; **Check for updates…** asks at any time. When there is a newer version, the editor says so and leads to the releases page. It installs nothing by itself; installing from inside the app, signed for exactly that version, is built and will be switched on with a later version.
 
-## Terms of use *(from the next alpha on)*
-At the first start the editor shows its terms of use and this privacy statement, and goes on only when you agree to the terms. It asks again when either changes. Until you agreed, it sends nothing of its own. Agreeing to the terms is not consent to usage figures; that is asked separately. Both texts: **Settings… → About**, or [TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md).
+## Terms of use
+The editor has terms of use ([TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md)) beside the privacy statement. Both are still drafts, so 0.2.1 does not ask you to agree. Once they are final, the editor shows them at its first start and goes on when you agree; agreeing is not consent to usage figures, which is asked separately.
 
 ## Good to know
 - **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.

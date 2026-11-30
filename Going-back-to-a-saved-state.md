@@ -1,5 +1,3 @@
-> **From the next alpha on.** Alpha 0.1.0 does not keep saved states yet.
-
 > **TL;DR**
 > - Switch it on: **Settings… → Files → Keep saved states**. It is **off** until you do.
 > - **States…** (top bar) lists them. Choose one to see what would come back and what would go, then **Restore**.

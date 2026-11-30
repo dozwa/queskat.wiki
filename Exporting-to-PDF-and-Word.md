@@ -28,7 +28,7 @@ Keys found nowhere are listed after the export and stay in the text as you typed
 | **Your own LaTeX** | If a LaTeX (TeX Live, MacTeX, MiKTeX…) is installed, choose it under **Typeset with**. The editor remembers it |
 | **Where exports go** | Settings… → Files → **Folder for exports to PDF and Word**. Without it, exports land next to your document |
 
-## Type and layout *(from the next alpha on)*
+## Type and layout
 Under **Type and layout** in the export dialog you set what a faculty or a call for papers prescribes:
 - typeface of text, headings and code, and the size (9 to 14 pt);
 - margins, for all four sides or each side, and two-sided pages;
@@ -48,7 +48,6 @@ What you leave at **Standard** is as pandoc has it. The choice is kept per docum
 - A **Word file** gets the same layout written into its styles, so you can go on changing it in Word.
 
 ## Good to know
-- **Word files (alpha 0.1.0):** page size, fonts and styles are set in Word afterwards.
 - The installer brings pandoc and Typst along (about 60 MB more download). Their licences: `src-tauri/tools/` in the repository.
 - The PDF has its own typeface. The font you see while writing is only for writing.
 - If you see *"Zotero with Better BibTeX is not running"*: references come from your bibliography files only. Start Zotero and export again.
