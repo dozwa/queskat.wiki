@@ -24,6 +24,15 @@ The editor only sees what happens inside it. Used something else for this work, 
 
 Made a mistake? Click **Correct** or **Take back**. The old line stays in the log; the disclosure shows what holds now.
 
+## Keeping the chat itself *(from the next alpha on)*
+With a statement you can keep the chat or file it rests on: **Add a chat or file…** or **Paste a chat…** in the form.
+- **ChatGPT or Claude.ai data export** (`conversations.json`) and **Claude Code transcripts** (`.jsonl`): the editor lists the conversations and keeps only those you tick, as plain text. Tool calls, files and pictures in a chat are left out and counted.
+- **The log of the CoWriting plugin** (`ai-log/<month>.jsonl`) or of another QuesKat document: each session is a conversation to keep.
+- **A pasted chat** from any tool: lines starting with *Prompt:* / *Answer:* (also *You:*, *ChatGPT:*, *Frage:*, *Antwort:*) become a chat; otherwise the text is kept as it is.
+- **Any other file** (a PDF, a screenshot), up to 25 MB.
+
+Everything goes to `.queskat/<file>/external/` and travels with the document. The log names each file with its size and SHA-256 checksum, which shows the file is unchanged since you kept it, not that the chat took place as it says. A kept chat can be classified like an answer (used, changed, not used, only informed). **Also write the appendix of AI use outside the editor** in the disclosure prints the chats in full. Passages from a kept chat that you paste into your text are found like the editor's own AI text. The AI you ask in the editor is not given these files.
+
 ## Good to know
 - The log is a folder next to your document: `.cowriting/<your file>/ai-log/`. → [[Files and folders|Files-and-folders]]
 - It stays with the document. Use **Move…** to rename or move, and the log goes along.

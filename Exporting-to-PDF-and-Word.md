@@ -28,8 +28,28 @@ Keys found nowhere are listed after the export and stay in the text as you typed
 | **Your own LaTeX** | If a LaTeX (TeX Live, MacTeX, MiKTeX…) is installed, choose it under **Typeset with**. The editor remembers it |
 | **Where exports go** | Settings… → Files → **Folder for exports to PDF and Word**. Without it, exports land next to your document |
 
+## Type and layout *(from the next alpha on)*
+Under **Type and layout** in the export dialog you set what a faculty or a call for papers prescribes:
+- typeface of text, headings and code, and the size (9 to 14 pt);
+- margins, for all four sides or each side, and two-sided pages;
+- line spacing, one or two columns, indented paragraphs, ragged right, numbered headings;
+- page numbers: none, bottom middle, bottom or top outer, none on the first page.
+
+What you leave at **Standard** is as pandoc has it. The choice is kept per document. What your front matter sets (`fontsize`, `geometry`, `mainfont`, …) comes first, and the dialog says which.
+
+| You want to… | Do this |
+|---|---|
+| See it before exporting | **Preview** opens a temporary PDF or Word file |
+| Reuse a layout | **Keep this layout…**, then **Kept layouts** in any document. Pass it on as a file; **From a file…** takes one in |
+| Use your faculty's Word template | **Choose a Word template…**: typefaces, page, header and footer come from it |
+
+- A typeface this computer lacks is named in the dialog. Typst then uses another one; LaTeX stops.
+- With LaTeX, a typeface by name needs XeLaTeX or LuaLaTeX; sizes other than 10/11/12 pt need KOMA-Script.
+- A **Word file** gets the same layout written into its styles, so you can go on changing it in Word.
+
 ## Good to know
-- **Word files:** page size, fonts and styles are set in Word afterwards.
+- **Word files (alpha 0.1.0):** page size, fonts and styles are set in Word afterwards.
+- The installer brings pandoc and Typst along (about 60 MB more download). Their licences: `src-tauri/tools/` in the repository.
 - The PDF has its own typeface. The font you see while writing is only for writing.
 - If you see *"Zotero with Better BibTeX is not running"*: references come from your bibliography files only. Start Zotero and export again.
 

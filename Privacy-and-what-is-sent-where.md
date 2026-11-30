@@ -23,7 +23,13 @@ It **never** contains your text, your questions, the AI's answers, file names, a
 - Turn it off or delete it: **Settings… → About → Technical log**.
 
 ## Usage figures
-The editor can ask whether it may tell its maker that it is used: a sign of use at start, and session figures. **Only with your consent**, and it shows exactly what would be sent. In version 0.1.0 this is **switched off completely**.
+The editor can ask whether it may tell its maker that it is used: a sign of use at start, and session figures. **Only with your consent**, and it shows exactly what would be sent. In version 0.1.0 this is **switched off completely**. When it is on, each message is encrypted with a public key built into the editor and padded to a fixed length, so only the maker's server can read it.
+
+## Updates *(from the next alpha on)*
+At each start a released version reads one file on GitHub that names the newest version: a plain request to a fixed address, carrying nothing about you, your system or your documents (GitHub sees your internet address, as every server does). Switch it off under **Settings… → About**; **Check for updates…** asks at any time. Nothing is fetched by itself: **Install and restart** fetches the new version from the project's releases and installs it only if it carries the editor's signature for exactly that version. The dev app never checks.
+
+## Terms of use *(from the next alpha on)*
+At the first start the editor shows its terms of use and this privacy statement, and goes on only when you agree to the terms. It asks again when either changes. Until you agreed, it sends nothing of its own. Agreeing to the terms is not consent to usage figures; that is asked separately. Both texts: **Settings… → About**, or [TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md).
 
 ## Good to know
 - **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.

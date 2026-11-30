@@ -10,6 +10,8 @@
 - [[Plan and progress|Plan-and-progress]]
 - [[Sources and citations|Sources-and-citations]]
 - [[Export to PDF and Word|Exporting-to-PDF-and-Word]]
+- [[Projects of several files|Projects-of-several-files]]
+- [[Going back to a saved state|Going-back-to-a-saved-state]]
 
 **Working with the AI**
 - [[Asking the AI|Asking-the-AI]]

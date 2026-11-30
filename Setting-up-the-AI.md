@@ -42,6 +42,7 @@ With a model on your computer, the address is filled in and you only choose the 
 - **"untested model"**, shown in yellow at the bottom left: the editor has not yet checked whether this model keeps to the rules (no ghostwriting, no made-up references). Right now *every* model shows this. It still **cannot change your text**, and everything is still logged.
 - Some small models **cannot use tools**. They get your whole document with each question and cannot write notes. The editor tells you.
 - **Claude Code:** Anthropic's terms do not clearly say whether another app may start Claude Code under a Pro or Max subscription. If you want to be sure, use an API key. Details: [[Limits and known issues|Limits-and-known-issues]].
+- **What Claude Code may do here:** for each question the editor starts your own `claude` program with every tool of its own switched off (files, shell, web); it gets only the editor's tools, which cannot write your document, and a call that reports any other tool is stopped. Your Claude Code settings, memory, plugins, skills and MCP servers are not loaded, the conversation is not kept, and the editor never reads or stores the sign-in.
 - What exactly is sent where: [[Privacy|Privacy-and-what-is-sent-where]].
 
 **See also:** [[First steps|First-steps]] · [[Settings|Settings]]

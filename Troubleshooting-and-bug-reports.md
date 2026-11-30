@@ -37,4 +37,7 @@
 ## Ideas and wishes
 Settings… → About → **Give feedback…** works the same way: choose *Something is missing*.
 
+## Supporting the editor
+Every tenth start the editor asks, once, for a coffee, feedback or a star on GitHub. After a coffee or feedback it stays quiet for twenty starts, and after a star it never asks for one again.
+
 **See also:** [[Limits and known issues|Limits-and-known-issues]] · [[FAQ|FAQ]]

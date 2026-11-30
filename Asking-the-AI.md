@@ -34,4 +34,7 @@
 - If an AI tries to write somewhere it may not, the editor refuses, and this is logged and listed in your disclosure.
 - If you ask it to write text for you, it says no, or it marks what it wrote as **AI text** for your disclosure.
 
+## Ticking off hints *(from the next alpha on)*
+Every list item and table row in an answer has a box to **tick it off as done**; **Mark all** ticks the whole answer. The ticks stay when you close the document. They are your working aid: they are in neither the log nor the disclosure. What you did with the answer is still its classification.
+
 **See also:** [[Classifying answers|Classifying-answers]] · [[Experts|Experts]] · [[The AI log|The-AI-log]]

@@ -18,6 +18,8 @@ My thesis/
         └── disclosure/      ← the disclosures you wrote
 ```
 
+From the next alpha on the folder is called **`.queskat`** (an existing `.cowriting` is copied over, never moved), and it can also hold `external/` (chats and files kept with a statement of outside AI use), `states/` (saved states, see [[Going back to a saved state|Going-back-to-a-saved-state]]) and `marks.json` (hints you ticked off). A picture you copy in goes to `images/` beside the document.
+
 The folder appears the first time you ask the AI. Your **experts, briefs, plan and linked files** are kept in the editor's own settings folder (see Settings… → About), one folder per document.
 
 ## Seeing hidden folders
