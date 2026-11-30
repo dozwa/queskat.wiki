@@ -12,7 +12,7 @@
 |---|---|---|
 | **The AI** | Provider, key, model, longest answer | [Setting up the AI](Setting-up-the-AI) |
 | **Live review** | Pause, time between reviews, reviews an hour | [Live review](Live-review) |
-| **Text and look** | Light or dark, typeface and size of your text, line length, size of buttons and panels, spelling marks | below |
+| **Text and look** | Light or dark, typeface and size of your text, line length, size of buttons and panels, spelling marks, tabs of the side panel | below |
 | **Files** | Start folder for documents, folder for exports, saving by itself, reopening the last document | below |
 | **Language** | Four languages | [Languages](Languages) |
 | **Shortcuts** | Keys for what you do often | [Keyboard shortcuts](Keyboard-shortcuts) |
@@ -25,6 +25,7 @@
 - **Length of a line**: narrow (~60 letters), standard (~75) or wide (~90).
 - **Size of buttons and panels**: small, standard, large, larger. Your text keeps its own size.
 - **Underline spelling mistakes**.
+- **Tabs of the side panel** (from the next alpha on): which tabs are in the row. As standard **Ask**, **Experts**, **Sources** and **Log**; tick **Live review**, **Plan** or **Project** to add them. A tab you untick only leaves the row: what it holds stays, and its shortcut still opens it. **Ask** is always there.
 
 This only changes what you see while writing. The exported PDF or Word file has its own typeface.
 

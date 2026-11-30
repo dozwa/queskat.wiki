@@ -1,6 +1,7 @@
 > **TL;DR**
 > - Write down what your text must reach: **a goal, targets, sections and points**.
 > - The **Plan** tab (Cmd/Ctrl+4) shows how far you are: % done, days left, words per day.
+> - No **Plan** tab? from the next alpha on it is added under **Settings… → Text and look → Tabs of the side panel**; Cmd/Ctrl+4 opens it anyway.
 > - **Check the points** asks the AI which of your points the text already makes.
 > - The plan is yours. The AI cannot change it.
 

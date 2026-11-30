@@ -15,9 +15,11 @@
 | 1 | **Top bar** | Open, New, Save, **Move…** (rename), word count, **Export…**, **Disclosure…**, **Settings…**, **Report a bug** |
 | 2 | **Markdown buttons** | Headings, bold, lists, links, citations… → [Writing markdown](Writing-markdown) |
 | 3 | **Your text** | Write. Only you can change it. |
-| 4 | **Side panel tabs** | **Ask**, **Experts**, **Live review**, **Plan**, **Sources**, **Log** |
+| 4 | **Side panel tabs** | **Ask**, **Experts**, **Sources**, **Log** (plus **Live review**, **Plan** and **Project** when you add them, see below) |
 | 5 | **The AI's answer** | Read it, then mark what you did with it |
 | 6 | **Footer** | The AI in use, view switches (**Line numbers**, **Source**, **Calm**), how many AI inputs are logged |
+
+> **From the next alpha on**, the side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**. Alpha 0.1.0 shows all its tabs.
 
 ## Your first ten minutes
 1. **Open** a document (or start a **New** one).

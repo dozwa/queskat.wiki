@@ -1,5 +1,7 @@
 # QuesKat
 
+<p align="center"><img src="images/queskat-logo.png" alt="QuesKat – Assisted Editor" width="380"></p>
+
 > **New name.** This app was called **CoWriting Editor** until November 2026. The released alpha 0.1.0
 > still carries the old name, and so do this guide's screenshots and folder names (`.cowriting`).
 > The next alpha is the first called QuesKat; it takes over everything you have, and this guide

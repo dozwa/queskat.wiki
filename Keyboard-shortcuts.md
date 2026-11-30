@@ -32,6 +32,8 @@
 |---|---|---|---|---|---|
 | Ask | Experts | Live review | Plan | Sources | Log |
 
+A shortcut also opens a tab that is not in the row (see [Settings](Settings#text-and-look)).
+
 **Markdown**
 
 | Action | Keys |

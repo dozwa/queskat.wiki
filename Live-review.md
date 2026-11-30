@@ -1,6 +1,7 @@
 > **TL;DR**
 > - Experts **read along while you write** and leave short hints.
 > - Open the **Live review** tab (Cmd/Ctrl+3) and tick **Live review** to turn it on. It is **off** until you do.
+> - No **Live review** tab? from the next alpha on it is added under **Settings… → Text and look → Tabs of the side panel**; Cmd/Ctrl+3 opens it anyway.
 > - Under **Who watches** tick the experts you want.
 > - Hints arrive when you pause typing (20 seconds by default), at most once a minute.
 
