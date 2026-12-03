@@ -19,8 +19,9 @@
 | **Personal data** | The editor does not check your text or questions for personal data. |
 | **Claude Code** | Anthropic's terms do not clearly say whether another app may start Claude Code under a Pro or Max subscription. The editor never reads or stores the sign-in, but if you want certainty, use an API key. |
 
-## Known gaps in 0.2.1
-- **No installing from inside the app yet.** The editor tells you of a newer version; download it from the [Releases page](https://github.com/dozwa/queskat/releases).
+## Known gaps in 0.2.2
+- **0.2.1 does not update itself.** Install 0.2.2 by hand once; from then on updates come from inside the app → [Installing](Installing#updates).
+- **Mac:** quitting from the Dock's menu or logging out ends the editor **without asking** about unsaved changes. Closing the window and **Cmd+Q** do ask. Save first, or switch on saving by itself (Settings… → Files).
 - **Windows** installer is not signed: SmartScreen warns once.
 - **Mac:** Apple chips only (no Intel build yet).
 - **Language:** some messages and the system menu are English only.

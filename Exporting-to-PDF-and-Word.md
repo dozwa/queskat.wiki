@@ -48,6 +48,7 @@ What you leave at **Standard** is as pandoc has it. The choice is kept per docum
 - A **Word file** gets the same layout written into its styles, so you can go on changing it in Word.
 
 ## Good to know
+- **Export hints:** places where the export will read your markdown differently from the view are underlined and counted in the status bar. They do not stop the export. Switching **Export hints** off in the footer also stops the export dialog from warning. → [Writing markdown](Writing-markdown#where-the-export-reads-differently)
 - The installer brings pandoc and Typst along (about 60 MB more download). Their licences: `src-tauri/tools/` in the repository.
 - The PDF has its own typeface. The font you see while writing is only for writing.
 - If you see *"Zotero with Better BibTeX is not running"*: references come from your bibliography files only. Start Zotero and export again.

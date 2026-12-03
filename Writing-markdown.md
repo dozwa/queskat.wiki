@@ -1,7 +1,7 @@
 > **TL;DR**
 > - Markdown is **plain text with a few marks**: `#` for a heading, `**bold**`, `- ` for a list.
 > - You don't have to learn it: the **buttons above the text** write the marks for you.
-> - The text is styled while you type. **Source** (in the footer) shows every mark.
+> - The text is shown **much as the export will set it**; where the cursor is, the marks stay visible. **Source** (in the footer) shows every mark.
 > - **How markdown works** (top right of the button row) has a cheat sheet.
 
 ![The markdown buttons](images/formatbar.png)
@@ -35,6 +35,7 @@ Select text first and the button puts the marks around it. With nothing selected
 | **Markdown buttons** | Shows or hides the button row |
 | **Line numbers** | Numbers the lines. Useful because the AI's answers name lines ("line 14") |
 | **Source** | Shows the text exactly as saved, with every mark |
+| **Export hints** | Underlines the places the export reads differently (see below). Off: no underlines; the count stays in the status bar |
 | **Calm** | Hides the explanations around the controls. Warnings stay |
 
 ## Find and replace
@@ -52,8 +53,24 @@ Select text first and the button puts the marks around it. With nothing selected
 ## Words and characters
 The top bar counts words and characters (with spaces; a click shows the count without). Front matter, code, comments, citation keys and marks are not counted. **Select text** and the bar counts the selection instead: that is how you check an abstract against its limit.
 
+## How the text is shown
+The view sets the text much as the PDF or Word file will:
+- a **picture** on a paragraph of its own is shown as a picture, at the width you gave, with its description as a caption;
+- a **table** is drawn as a table;
+- **citations** and **footnotes** are marked;
+- a **numbered list** is numbered as the export numbers it;
+- a **comment** is only a small hint, because it does not reach the export.
+
+In the paragraph the cursor is in, the markdown stays as you wrote it. Lines you break inside a paragraph stay as lines; to see them run together as the export sets them, switch on **Show the lines of a paragraph run together** in Settings… → Text and look.
+
+It is an approximation: page breaks, the template's typefaces and where figures end up are not shown. **Preview** in the export dialog shows the real thing.
+
 ## Where the export reads differently
 The editor's view is more lenient than the export (a list right under a line of text, single line breaks). Such places are **underlined with a dashed line** and counted in the status bar. A click on the count lists them with what to write; where an empty line mends it, a button puts it in.
+
+- A text written **one sentence to a line** is not marked: where each line ends a sentence, the export running the lines together is what you want.
+- If you break lines inside a paragraph on purpose, switch off **Show line breaks inside a paragraph as an export hint** in Settings… → Text and look. Those lines are then neither underlined nor counted.
+- **Export hints** in the footer switches the underlines off altogether. The count stays as a quiet hint, and the export dialog no longer warns.
 
 ## Good to know
 - **New paragraph = an empty line.** A single line break does not start a new paragraph.

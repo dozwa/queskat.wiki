@@ -14,9 +14,10 @@ My thesis/
     └── thesis.md/
         ├── ai-log/          ← every question and answer
         ├── snapshots/       ← your document as it was at each question
-        ├── notes/           ← the only place the AI may write
-        └── disclosure/      ← the disclosures you wrote
+        └── notes/           ← the only place the AI may write
 ```
+
+The [[disclosure|Disclosure]] is not in the hidden folder: it is written beside your document (`thesis.ai-register.en.md` and so on).
 
 Up to alpha 0.1.0 (CoWriting Editor) the folder was called `.cowriting`; QuesKat copies it to `.queskat` the first time it opens the document, and changes nothing in the old one. The folder can also hold `external/` (chats and files kept with a statement of outside AI use), `states/` (saved states, see [[Going back to a saved state|Going-back-to-a-saved-state]]) and `marks.json` (hints you ticked off). A picture you copy in goes to `images/` beside the document.
 
@@ -25,7 +26,6 @@ The folder appears the first time you ask the AI. Your **experts, briefs, plan a
 ## Seeing hidden folders
 - **Mac Finder:** press **Cmd+Shift+.** (dot)
 - **Windows Explorer:** View → Show → **Hidden items**
-- Or click **Show in its folder** in the disclosure dialog.
 
 ## Rename or move a document
 
@@ -37,6 +37,9 @@ The folder appears the first time you ask the AI. Your **experts, briefs, plan a
 | Moving only the file to another folder | The log stays behind. Move the file back, or move `.queskat/<name>/` along by hand. |
 
 The editor **never** attaches a log by itself. It always asks.
+
+## Closing with unsaved changes
+Closing the window or quitting (also with **Cmd+Q**) while the text has unsaved changes asks first: **Save**, **Don't save** or **Cancel**.
 
 ## Good to know
 - **Back up** the `.queskat` folder. Without it your disclosure cannot be rebuilt.

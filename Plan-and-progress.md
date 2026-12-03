@@ -9,25 +9,25 @@
 
 ## Step by step
 1. Open the **Plan** tab and click **Make a plan**.
-2. Fill in the four headings (see below).
+2. Fill in the fields (see below). **Take the headings of your text** adds your headings as sections.
 3. Click **Save the plan**.
 4. Write. The figures update as you go.
 5. Now and then click **Check the points**.
 
 ![Writing the plan](images/plan-edit.png)
 
-## What goes under each heading
+## What goes into each field
 
-| Heading | What you write | Example |
+| Field | What you fill in | Example |
 |---|---|---|
-| **Goal** | One or two sentences: what should the reader know at the end? | `Show whether a short walk after lunch helps concentration.` |
-| **Targets** | A number after what you want to track; the deadline as a date | `- Words: 3000` · `- Deadline: 2027-03-31` |
-| **Sections** | One line each: heading, words, stage | `- Methods: 800, draft` |
-| **Points** | One line for each thing the text must say | `- The sample is described` |
+| **Goal** | One or two sentences: what should the reader know at the end? | Show whether a short walk after lunch helps concentration. |
+| **Targets** | Words, figures, tables, references, and a deadline. What you leave empty is not counted. | Words 3000 · Deadline 31 March 2027 |
+| **Sections** | One row each: the heading, its words, its stage. **↑ ↓** reorder, **Remove** takes one out. | Methods · 800 · draft |
+| **Points** | One for each thing the text must say. Tick one you have checked yourself. | The sample is described |
 
-- **Stages** are `outline`, `draft`, `revised` and `final`.
-- Put `[x]` before a point you have ticked yourself: `- [x] The research question is stated`.
+- **Stages** are outline, draft, revised and final.
 - Section names must match your headings in the text.
+- Prefer typing? **Edit as text** shows the plan as plain text (`## Goal`, `- Words: 3000`, `- Methods: 800, draft`, `- [x] a ticked point`); **Back to the fields** returns.
 
 ## What you see
 - **% of your plan**, **days left**, **words a day to get there**

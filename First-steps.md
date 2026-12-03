@@ -17,7 +17,7 @@
 | 3 | **Your text** | Write. Only you can change it. |
 | 4 | **Side panel tabs** | **Ask**, **Experts**, **Sources**, **Log** (plus **Live review**, **Plan** and **Project** when you add them, see below) |
 | 5 | **The AI's answer** | Read it, then mark what you did with it |
-| 6 | **Footer** | The AI in use, view switches (**Line numbers**, **Source**, **Calm**), how many AI inputs are logged |
+| 6 | **Footer** | The AI in use, view switches (**Line numbers**, **Source**, **Export hints**, **Calm**), how many AI inputs are logged |
 
 > The side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**.
 
