@@ -1,5 +1,3 @@
-> **On `dev`, in no release yet.** In Alpha 0.2.2 an expert answers with free text that you classify as a whole. This page describes what the branch `dev` holds and what comes with the next alpha; until then you have it only if you build the editor yourself.
-
 > **TL;DR**
 > - An expert answers with a **report**: one sentence on the whole, then **single points** as cards.
 > - A point is a **problem** (major, medium, minor) or an **observation**.
@@ -7,6 +5,9 @@
 > - Experts **ask you no questions**. Questions are yours.
 > - You set **how many points**, **from which weight on**, and **how much each says**.
 > - A review can cover **a part** of the document: what is selected, or sections.
+
+New in alpha 0.2.3. Before, an expert answered with free text that you classified as a whole.
+
 
 ## What a report looks like
 

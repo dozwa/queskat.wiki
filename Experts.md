@@ -44,6 +44,6 @@ Or, in the **Ask** tab, choose the expert under **Who to ask** and type your own
 - Every expert works under the same rules: **hints and questions, never text for your manuscript**.
 - Experts, briefs and files belong to **this document**. Another document has its own.
 
-> **On `dev`, in no release yet:** an expert answers with a report of single points, asks no questions, and each point is classified on its own. → [[Reports of the experts|Reports-of-the-experts]]
+> **Since 0.2.3** an expert answers with a report of single points, asks no questions, and each point is classified on its own. → [[Reports of the experts|Reports-of-the-experts]]
 
 **See also:** [[Live review|Live-review]] · [[Asking the AI|Asking-the-AI]]

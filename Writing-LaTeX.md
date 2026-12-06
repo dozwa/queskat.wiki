@@ -1,10 +1,11 @@
-> **On `dev`, in no release yet.** Alpha 0.2.2 does not open `.tex` files. This page describes what the branch `dev` holds and what comes with the next alpha; until then you have it only if you build the editor yourself.
-
 > **TL;DR**
 > - A file that ends in **`.tex`** opens as the LaTeX document it is. Nothing is turned into markdown, and a save changes only the lines you changed.
 > - The AI, the experts, live review, the log, the plan and the disclosure work as they do on markdown.
 > - **Build PDF…** builds the PDF with the **LaTeX on your computer**. The editor brings no LaTeX along and changes nothing about yours.
 > - A document of **several files** (`\input`, `\include`) is read as one document.
+
+New in alpha 0.2.3.
+
 
 ## Opening and writing
 

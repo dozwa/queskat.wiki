@@ -43,7 +43,7 @@ Closing the window or quitting (also with **Cmd+Q**) while the text has unsaved 
 
 ## Good to know
 - **Back up** the `.queskat` folder. Without it your disclosure cannot be rebuilt.
-- **Git or cloud folders:** the log contains your questions and the AI's answers. Decide whether you want that shared.
+- **Git or cloud folders:** the log contains your questions and the AI's answers. Decide whether you want that shared. In a git repository the editor asks you once → [[Syncing with git|Syncing-with-git]].
 - Synced folders (Dropbox, OneDrive) can make conflict copies if you write on two computers at once.
 
 <details>

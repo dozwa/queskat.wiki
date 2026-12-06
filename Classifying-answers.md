@@ -29,6 +29,6 @@ Many universities and funders ask *how* you used AI, not only *whether*. Your ch
 - The side panel tab shows how many answers wait for a choice, and so does the footer (*"1 to classify"*).
 - Hints from [[Live review|Live-review]] need no choice, but you can classify or reply to them.
 
-> **On `dev`, in no release yet:** a report of an expert is classified point by point, and what you did with the answer as a whole follows from that. → [[Reports of the experts|Reports-of-the-experts]]
+> **Since 0.2.3** a report of an expert is classified point by point, and what you did with the answer as a whole follows from that. → [[Reports of the experts|Reports-of-the-experts]]
 
 **See also:** [[The AI log|The-AI-log]] · [[Disclosure|Disclosure]]

@@ -7,18 +7,19 @@
 
 **Writing**
 - [[Writing markdown|Writing-markdown]]
-- [[Writing LaTeX|Writing-LaTeX]] *(on dev)*
+- [[Writing LaTeX|Writing-LaTeX]]
 - [[Plan and progress|Plan-and-progress]]
 - [[Sources and citations|Sources-and-citations]]
 - [[Export to PDF and Word|Exporting-to-PDF-and-Word]]
 - [[Projects of several files|Projects-of-several-files]]
 - [[Going back to a saved state|Going-back-to-a-saved-state]]
+- [[Syncing with git|Syncing-with-git]]
 
 **Working with the AI**
 - [[Asking the AI|Asking-the-AI]]
 - [[Classifying answers|Classifying-answers]]
 - [[Experts|Experts]]
-- [[Reports of the experts|Reports-of-the-experts]] *(on dev)*
+- [[Reports of the experts|Reports-of-the-experts]]
 - [[Live review|Live-review]]
 
 **Accounting for AI use**

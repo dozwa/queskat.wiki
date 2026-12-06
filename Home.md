@@ -5,7 +5,7 @@
 > **New name.** This app was called **CoWriting Editor** up to alpha 0.1.0. QuesKat takes over
 > everything an earlier version kept (it copies, never moves).
 
-> **New in 0.2.2:** QuesKat [updates itself](Installing#updates) from now on (0.2.1 is updated by hand once), the [[disclosure|Disclosure]] lies beside your document and can be a Word file or a PDF, the view sets the text [more as the export will](Writing-markdown#how-the-text-is-shown), and closing with unsaved changes asks first.
+> **New in 0.2.3:** [[LaTeX documents|Writing-LaTeX]] (`.tex`) open as they are and their PDF is built by the LaTeX on your computer, a document in a git repository is [[committed, pulled and pushed|Syncing-with-git]] from the editor, the experts answer with [[reports of single points|Reports-of-the-experts]] that you classify one by one, and a review can cover [a part of the document](Reports-of-the-experts#reviewing-a-part-of-the-document).
 
 > **TL;DR**
 > - A writing app for researchers. **You write. The AI reads along and comments.**
@@ -49,4 +49,4 @@ flowchart LR
 3. **Honest disclosure.** The editor writes the statement of your AI use from that log.
 
 > [!NOTE]
-> This is an **alpha** (version 0.2.2): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
+> This is an **alpha** (version 0.2.3): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
