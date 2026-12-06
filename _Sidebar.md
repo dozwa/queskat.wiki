@@ -7,6 +7,7 @@
 
 **Writing**
 - [[Writing markdown|Writing-markdown]]
+- [[Writing LaTeX|Writing-LaTeX]] *(on dev)*
 - [[Plan and progress|Plan-and-progress]]
 - [[Sources and citations|Sources-and-citations]]
 - [[Export to PDF and Word|Exporting-to-PDF-and-Word]]

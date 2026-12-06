@@ -4,6 +4,8 @@
 > - Everything needed comes with the editor. Nothing to install.
 > - Your document itself is not changed.
 
+> **On `dev`, in no release yet:** a LaTeX document (`.tex`) is not exported here. Its PDF is built by the LaTeX on your computer → [[Writing LaTeX|Writing-LaTeX#building-the-pdf]].
+
 ![The export dialog](images/export.png)
 
 ## Step by step
