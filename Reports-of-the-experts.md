@@ -77,6 +77,7 @@ You do not have to ask for a review of everything. Open **What is reviewed** und
 | **sections** | The sections you tick in the list of headings. A section holds its subsections |
 
 - It holds for an **expert** you choose under *Who to ask* and for the **ready-made requests** (Feedback, Structure, Language…). A question you type to the assistant is about what it says.
+- In the **Experts** tab, *Review a part…* at an expert opens the Ask tab with that expert chosen and the choice open. *Ask for a review* there reviews the whole document.
 - Places keep the **line numbers of the whole document**, so a click still goes to the right line.
 - Sections are read anew when you send, so the lines fit the text as it is then.
 - It works the same in a `.tex` file, by `\section` and its kin.
