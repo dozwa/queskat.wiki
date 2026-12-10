@@ -12,7 +12,7 @@
 |---|---|---|
 | **The AI** | Provider, key, model, longest answer | [Setting up the AI](Setting-up-the-AI) |
 | **Live review** | Pause, time between reviews, reviews an hour | [Live review](Live-review) |
-| **Text and look** | Light or dark, typeface and size of your text, line length, size of buttons and panels, spelling marks, tabs of the side panel | below |
+| **Text and look** | Light or dark, colour schemes, an accent colour, typeface and size of your text, line length, size of buttons and panels, spelling marks, tabs of the side panel | below |
 | **Files** | Start folder for documents, folder for exports, saving by itself, reopening the last document | below |
 | **Language** | Four languages | [Languages](Languages) |
 | **Shortcuts** | Keys for what you do often | [Keyboard shortcuts](Keyboard-shortcuts) |
@@ -20,6 +20,8 @@
 
 ## Text and look
 - **Light or dark**: as the system, light or dark.
+- **Colours when light** and **when dark**: a scheme for each. Light: Standard, Chalk, Mist, Sepia, Sand. Dark: Standard, Slate, Midnight, Olive, Lagoon. Each mode also has one **for colour blindness** and one of **high contrast**. A small preview beside the choice shows the scheme.
+- **Accent colour**: a colour of your own for the main button of a dialog, ticks, the line under the chosen tab and the frame around what the keyboard is on. The editor draws it a little darker or lighter where it would not stand apart from the scheme's page. Blue, red, green and yellow keep what they stand for.
 - **Typeface of your text**: Literata (book serif), Hanken Grotesk (sans serif), a serif of your computer, monospace, or any font installed on your computer by name.
 - **Size of your text**: 13 to 28 pixels (standard 18).
 - **Length of a line**: narrow (~60 letters), standard (~75) or wide (~90).

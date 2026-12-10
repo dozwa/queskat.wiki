@@ -34,7 +34,7 @@ The folder appears the first time you ask the AI. Your **experts, briefs, plan a
 | **Move…** in the editor | Document and log move together. Best way. |
 | Moving the whole folder (with `.queskat`) | Fine. Everything follows. |
 | Renaming the file outside the editor, same folder | When you open it, the editor asks: *"Is this that document, renamed?"* Click **Yes, continue its log**. |
-| Moving only the file to another folder | The log stays behind. Move the file back, or move `.queskat/<name>/` along by hand. |
+| Moving only the file to another folder | When you open it, the editor names the folder where its log was left and asks: *"Is this that document, moved here?"* Click **Yes, continue its log**, and the log and the project's settings come along. This works on the computer you last worked on, for the folders the editor remembers (the last 200); otherwise move `.queskat/<name>/` along by hand. |
 
 The editor **never** attaches a log by itself. It always asks.
 

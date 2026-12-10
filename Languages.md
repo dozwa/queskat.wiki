@@ -20,6 +20,6 @@ Tick **Only for *your-file*.md** to give one document its own writing, AI and di
 ## Good to know
 - Quotations from your text stay as you wrote them, whatever the AI's language.
 - In a German window the experts have German names. The log and the disclosure keep their English names, so a log reads the same everywhere.
-- Some messages about files and providers, and the system menu (File, Edit, View…), are still English only.
+- What the editor reports about files, providers and the export is German in a German window. Still English only: the system menu (File, Edit, View…), a few details in the Sources tab, and the reason an answer was cut off.
 
 **See also:** [[Settings|Settings]] · [[Disclosure|Disclosure]]

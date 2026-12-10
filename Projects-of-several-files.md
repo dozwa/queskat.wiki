@@ -24,16 +24,26 @@ Every file in its order with its words, the words its own plan sets, how far tha
 ## The whole project as one
 For a file of a project, **Export…** and **Disclosure…** ask **Of**: this document, or the whole project.
 
-- **Export of the whole:** all files in the project's order as one PDF or Word file, beside the project's file. Title, author and language come from the first file's front matter. Footnotes named alike in several chapters (`[^1]`) stay apart; pictures are found from the folder of the file that names them.
+- **Export of the whole:** all files in the project's order as one PDF or Word file, beside the project's file. Title, authors, date and abstract come from the project's **title page** (below). Headings stay at the level you wrote them. Footnotes named alike in several chapters (`[^1]`) stay apart; pictures are found from the folder of the file that names them.
 - **Disclosure of the whole:** made of the AI logs of all files, names the project and its files. Each file still has its own as well.
+
+## The title page of the project
+**Project** tab → **Title, authors and abstract…** takes a title, a subtitle, the authors (one per line), a date and an abstract once for the whole project. They are kept in the project's file.
+
+- In an export of the whole they are its front matter, and the front matter of the single files is left out there, also what else it holds (`lang:`, `csl:`). The language comes from the export's settings, the sources from the project's list.
+- A file exported alone keeps its own front matter.
+- A project without a title page is exported as before: the first file's front matter stands for the whole.
 
 ## May the AI read the other chapters?
 As standard the AI sees only the file you ask in, so it stays with the chapter you work on. **The AI may read the other files of the project** (Project tab) changes that, and can be switched off at any time. Then the AI can list the files, search them for a word and read one, when a question reaches beyond the open chapter. It can change none of them; the log names what it read, and what it reads goes to your AI provider like the open document.
+
+**For one question only:** while the switch is off, a check box under the question field (**Ask** tab) allows it for the question you are asking. It is empty again afterwards, and the log says of that question that the other files could be read.
 
 ## Good to know
 - **Open…** also takes the project's file and opens its first file.
 - A document is found to be part of a project when a project file in its folder, or up to three folders above, lists it.
 - The project's settings are kept in the editor's folder under `projects/project-<id>/`. The id is in the project's file, so renaming the file or moving the folder on the same computer keeps them.
+- **A copy of a project is a project of its own.** Duplicate the folder as a start for the next book, and the copy gets the experts, background files, sources and AI settings as they were when you first open it; the editor says so once. From then on a change in one changes nothing in the other. Nothing is written into the project's file for it.
 - Nothing in a manuscript is changed by any of this.
 
 **See also:** [[Plan and progress|Plan-and-progress]] · [[Exporting to PDF and Word|Exporting-to-PDF-and-Word]] · [[Disclosure|Disclosure]]
