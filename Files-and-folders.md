@@ -17,6 +17,18 @@ My thesis/
         └── notes/           ← the only place the AI may write
 ```
 
+A project made with **New…** lies in a folder of its own:
+
+```
+My thesis/                       My thesis/
+├── My thesis.queskat.json       ├── main.tex
+└── chapters/                    ├── references.bib
+    ├── 01-introduction.md       └── chapters/
+    └── 02-method.md                 ├── 01-introduction.tex
+                                     └── 02-method.tex
+   (markdown project)               (LaTeX project)
+```
+
 The [[disclosure|Disclosure]] is not in the hidden folder: it is written beside your document (`thesis.ai-register.en.md` and so on).
 
 Up to alpha 0.1.0 (CoWriting Editor) the folder was called `.cowriting`; QuesKat copies it to `.queskat` the first time it opens the document, and changes nothing in the old one. The folder can also hold `external/` (chats and files kept with a statement of outside AI use), `states/` (saved states, see [[Going back to a saved state|Going-back-to-a-saved-state]]) and `marks.json` (hints you ticked off). A picture you copy in goes to `images/` beside the document.

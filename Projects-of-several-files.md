@@ -6,7 +6,15 @@
 
 The **Project** tab is not in the row as standard: add it under **Settings… → Text and look → Tabs of the side panel**.
 
-## Step by step
+## A new project
+**New…** → **Markdown project** or **LaTeX project** makes a folder of its own with everything in it. You give the title, the authors and the names of the chapters (one per line).
+
+- **Markdown project:** one `.md` file per chapter in `chapters/`, and the project's file with its title page.
+- **LaTeX project:** `main.tex` and one `.tex` file per chapter, as LaTeX itself has it → [[Writing LaTeX|Writing-LaTeX]].
+
+A folder that already holds files is refused, so nothing is written over.
+
+## A project of files you have
 1. Open the first chapter.
 2. **Project** tab → **Make a project of several files…**. The editor writes one small file beside it, `<name>.queskat.json`, which lists the files in their order.
 3. **Add** more files: a markdown file that is there, or a new, empty one. A file can be in one project only.

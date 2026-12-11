@@ -14,6 +14,8 @@
 | **Answers are poor or ignore the rules** | Try a larger model. Small local models often struggle. |
 | **"Zotero with Better BibTeX is not running"** | Start Zotero. Install the Better BibTeX add-on if you haven't. |
 | **Export: "A PDF needs a program that typesets it"** | Choose **Typst** under **Typeset with**. Word export always works. |
+| **"No LaTeX was found on this computer"** | Install the LaTeX the dialog names and click **Check again**. If it is installed already, click **Choose folder…** and choose its folder → [Writing LaTeX](Writing-LaTeX#is-latex-installed). |
+| **LaTeX "is in … but could not be started"** | That installation is broken or was removed. Repair or reinstall it, or choose the folder of another one. |
 | **Export: "pandoc was not found"** | The installation is incomplete. Reinstall the editor. |
 | **Citation keys stay as `[@key]` in the PDF** | The key is not in Zotero or your bibliography file. The Sources tab lists missing keys. |
 | **I can't find the `.queskat` folder** | It is hidden → [Files and folders](Files-and-folders). |

@@ -3,17 +3,36 @@
 > - The AI, the experts, live review, the log, the plan and the disclosure work as they do on markdown.
 > - **Build PDF…** builds the PDF with the **LaTeX on your computer**. The editor brings no LaTeX along and changes nothing about yours.
 > - A document of **several files** (`\input`, `\include`) is read as one document.
+> - **New…** makes a LaTeX document or a whole LaTeX project. The first time, the editor looks whether **LaTeX is installed** and says so if not.
+> - **Hints** in the text show what does not match or leads nowhere, before LaTeX is run.
 
-New in alpha 0.2.3.
+New in alpha 0.2.3. The "New…" dialog, the look for LaTeX, the hints and "How LaTeX works" came with 0.2.6.
 
 
 ## Opening and writing
 
-Open a `.tex` file as you open any document, or make a new one whose name ends in `.tex`: it starts with the few lines LaTeX needs.
+Open a `.tex` file as you open any document, or click **New…** and choose **LaTeX document** or **LaTeX project**.
+
+| You choose | You get |
+|---|---|
+| **LaTeX document** | One `.tex` file with the class `article`, your writing language (babel), title and authors if you gave them, and a first section |
+| **LaTeX project** | A folder of its own with `main.tex`, one file per chapter in `chapters/` (taken in with `\input`) and, if you cite, `references.bib` |
+
+The dialog asks for the title, the authors, for a project its class (article, report, book) and the names of its chapters, and how you cite: not yet, BibTeX with natbib, or biblatex with Biber. Nothing that is there already is written over.
 
 - The source is shown as it is. Commands, comments and mathematics are set back a little, so that the prose stands out.
 - You can go on working on the same file in Overleaf, in another editor or with co-authors: the editor never reflows or reformats it, and it keeps the file's line endings.
 - If the file is changed outside the editor while it is open, the editor loads it again, or lets you choose when you have unsaved changes.
+
+## Is LaTeX installed?
+
+When you open or begin your first LaTeX document, the editor looks for LaTeX on your computer and starts it once to see that it runs.
+
+- **It works:** nothing is shown.
+- **None is found, or the one found does not start:** the dialog **LaTeX on this computer** opens. It names the LaTeX that is usual on your system (MacTeX, MiKTeX, TeX Live) with the way to its page; Tectonic, a small one, is behind **More**. Install it, then click **Check again**. The editor downloads and installs nothing itself.
+- **LaTeX is installed but not found:** click **Choose folder…** and choose the folder that holds `pdflatex`, or the folder of the whole installation. A folder without a LaTeX is refused.
+
+You can go on writing without LaTeX; only the PDF cannot be built here. The dialog opens by itself once. Later you find it under **Build PDF… → LaTeX on this computer…**.
 
 ## The buttons
 
@@ -21,15 +40,39 @@ Open a `.tex` file as you open any document, or make a new one whose name ends i
 
 | Button | Writes |
 |---|---|
-| H2 / H3 | `\section{…}`, `\subsection{…}` |
+| H1 / H2 / H3 | `\section{…}`, `\subsection{…}`, `\subsubsection{…}` |
 | **B** / *I* | `\textbf{…}`, `\emph{…}` |
 | List / Numbered list | `itemize`, `enumerate` with `\item` |
+| Quotation | a `quote` environment around the selected lines |
 | Picture | a `figure` with `\includegraphics`, a caption and a label |
+| Table | a `table` with `tabular`, a caption and a label to rename |
 | `\c` Citation | `\cite{key}` → [[Sources and citations|Sources-and-citations]] |
 | a¹ Footnote | `\footnote{…}` |
 | Comment out | `% ` before each selected line |
 
 Select text first and the button puts the command around it. A second press takes it off again.
+
+**How LaTeX works**, at the right of the row, explains the commands worth knowing (the frame of the file, headings, lists, pictures, tables, labels and references, citations, formulas) and leads to two guides in your browser.
+
+> Until 0.2.5 there were two heading buttons, and the second wrote `\section`. Now the three buttons and their shortcuts are the three levels, as in markdown.
+
+## Hints in the text
+
+The editor reads the file while you write and underlines what LaTeX would stumble over. The footer counts them (**3 hints on the LaTeX**); a click lists them with their lines.
+
+| Hint | What it means |
+|---|---|
+| A brace is never closed, or closes nothing | `{` and `}` do not match |
+| `\begin{…}` has no `\end{…}`, or the reverse | An environment is left open or ended twice |
+| A label is given twice | Also when the other one is in another file of the document |
+| No `\label{…}` was found | A `\ref` leads nowhere: LaTeX sets "??" |
+| A key is in no bibliography file | A `\cite` leads nowhere: LaTeX sets "?" |
+| A file or picture is not there | `\input`, `\include` or `\includegraphics` names something missing |
+
+- The hints know the **whole document**: the labels of the other files, the bibliography the main file names.
+- **ChkTeX**, a checker that comes with TeX Live and MiKTeX, adds its remarks on style and typography where it is installed. They are in English and named as ChkTeX's. Switch them off under **Settings… → Text and look**.
+- **LaTeX hints** in the footer switches the underlines off; the count stays.
+- LaTeX itself has the last word. Formulas are not checked, and a document that makes labels with commands of its own can get a hint where LaTeX is content.
 
 ## Pictures
 

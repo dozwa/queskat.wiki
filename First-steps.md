@@ -1,5 +1,5 @@
 > **TL;DR**
-> - Click **Open a markdown file…** or **New document…**.
+> - Click **Open a markdown file…** or **New…**.
 > - Your text is on the left. The AI answers on the right, in the side panel.
 > - A short **tour** (12 steps, about two minutes) shows you everything. It starts by itself the first time.
 > - Save with **Cmd+S** (Mac) or **Ctrl+S** (Windows, Linux).
@@ -22,7 +22,7 @@
 > The side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**.
 
 ## Your first ten minutes
-1. **Open** a document (or start a **New** one).
+1. **Open** a document, or click **New…**: the dialog asks what to begin (a markdown or LaTeX document, or a project of several files), and for its title and authors.
 2. Go to **Ask** and click **Feedback**.
 3. Read the answer. Click **✓ used**, **✎ changed**, **✗ not used** or **ℹ info**. → [[Classifying answers|Classifying-answers]]
 4. Open the **Log** tab: your question and the answer are there.
@@ -30,6 +30,8 @@
 
 ## What is a "document" here?
 One **markdown file** (`.md`), anywhere on your computer. Markdown is plain text with a few marks for headings, lists and so on. → [[Writing markdown|Writing-markdown]]
+
+A **LaTeX file** (`.tex`) works as well. → [[Writing LaTeX|Writing-LaTeX]]
 
 The editor keeps the AI log in a hidden folder **`.queskat`** next to your file. → [[Files and folders|Files-and-folders]]
 

@@ -12,7 +12,7 @@
 |---|---|
 | Save | Mod+S |
 | Open a document | Mod+O |
-| New document | Mod+N |
+| New… (document or project) | Mod+N |
 | Export to PDF or Word | Mod+E |
 | Go to the question field | Mod+J |
 | Settings | Mod+, |
@@ -48,6 +48,8 @@ A shortcut also opens a tab that is not in the row (see [Settings](Settings#text
 | Citation | Mod+Shift+K |
 | Footnote | Mod+Alt+F |
 | Picture, Table | *(none)* |
+
+In a LaTeX document the same keys write LaTeX: Mod+Alt+1 / 2 / 3 are `\section`, `\subsection` and `\subsubsection`. A link has no LaTeX button.
 
 ## Change a shortcut
 1. **Settings… → Shortcuts**.

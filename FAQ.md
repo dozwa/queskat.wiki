@@ -16,6 +16,9 @@ Larger models usually give better feedback. Claude through an API key works well
 **Do I have to learn markdown?**
 No. The buttons above the text write it for you. → [[Writing markdown|Writing-markdown]]
 
+**Do I need LaTeX installed to write LaTeX?**
+Not to write, only to build the PDF. The editor says at your first LaTeX document whether it found one. → [[Writing LaTeX|Writing-LaTeX]]
+
 **Can I keep writing in Word?**
 You write here, in markdown, and **export to Word** at the end. → [[Exporting to PDF and Word|Exporting-to-PDF-and-Word]]
 

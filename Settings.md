@@ -28,6 +28,7 @@
 - **Size of buttons and panels**: small, standard, large, larger. Your text keeps its own size.
 - **Underline spelling mistakes**.
 - **Show line breaks inside a paragraph as an export hint** (on by default). Switch it off if you break lines on purpose, for example after each sentence. Those lines are then neither underlined nor counted; the other export hints stay. → [[Exporting|Exporting-to-PDF-and-Word]]
+- **Show ChkTeX's remarks among the hints on a LaTeX text** (on by default). Where ChkTeX is not installed, this does nothing. The editor's own hints stay either way. → [[Writing LaTeX|Writing-LaTeX]]
 - **Show the lines of a paragraph run together, as the export sets them** (off by default). With it on, the view joins the lines of a paragraph, as the PDF or Word file will.
 - **Tabs of the side panel**: which tabs are in the row. As standard **Ask**, **Experts**, **Sources** and **Log**; tick **Live review**, **Plan** or **Project** to add them. A tab you untick only leaves the row: what it holds stays, and its shortcut still opens it. **Ask** is always there.
 
