@@ -14,6 +14,7 @@
 | Find a reference / export | Search words, citekeys | **Zotero on your own computer** |
 | Each start, **only if you agreed** | A random number of the installation, the version, the kind of system | The maker's server |
 | Closing the editor, **only if you agreed to that too** | The same, plus minutes open, AI requests by kind of provider and model, number of documents, words added | The maker's server |
+| Closing the editor, **only if you agreed to that as well** (from 0.3.1) | How often each of the editor's functions was used, by the editor's own names for them | The maker's server |
 | Each start, unless switched off | A request for one file that names the newest version; nothing about you | GitHub |
 | Anything else | Nothing | Nobody |
 
@@ -28,9 +29,12 @@ It **never** contains your text, your questions, the AI's answers, file names, a
 ## Usage figures
 From version 0.3.0 the editor asks once, right after the terms of use: **May the editor say that it is used?** Nobody knows otherwise whether the work on it is worth it.
 
-- **Two separate ticks, none set for you:** a sign of use at each start, and in addition the figures of each session when the editor closes. **Send nothing** is a full answer, and the editor does the same with a no.
-- **Show what would be sent** shows the two messages exactly as they would go out. They never hold your text, your questions, the AI's answers, file names, paths or keys.
-- **Change your mind** at any time under **Settings… → About → Usage figures**. Taking a tick away withdraws that consent; with both gone, the installation's number is deleted from your computer.
+- **Three separate ticks, none set for you:** a sign of use at each start; the figures of each session when the editor closes; and, from 0.3.1, which functions of the editor are used. **Send nothing** is a full answer, and the editor does the same with a no.
+- **Which functions are used** means counts: how often the markdown or LaTeX buttons, the switches of the view (such as **Calm**), the tabs and dialogs, and commands like saving, exporting or asking were used while the editor was open. The names are a fixed list built into the editor (`format:bold`, `tab:log`, `did:exportDocument`); nothing else is counted, and not when, in which order or in which document. The editor is free, and these counts show what is worth developing further.
+- **Nobody can tell whose figures they are:** they carry a random number that is kept on your computer alone, and the maker's service stores no internet address and joins none with them.
+- **If you answered the question in 0.3.0,** 0.3.1 asks once more for the new part. Your earlier ticks stand as you set them.
+- **Show what would be sent** shows the messages exactly as they would go out. They never hold your text, your questions, the AI's answers, file names, paths or keys.
+- **Change your mind** at any time under **Settings… → About → Usage figures**. Taking a tick away withdraws that consent; with all of them gone, the installation's number is deleted from your computer.
 - **To have figures deleted** that were already sent, write to the address in the privacy statement and name the installation's number (About shows it while a consent stands).
 
 Where they go: each message is encrypted on your computer for the maker's server and padded to a fixed length. It travels through Cloudflare's network, which sees your internet address like every server does but cannot read the message, to a server at Hetzner in Germany. The service there keeps no internet address and no time of day. Figures are kept for 365 days; encrypted backups hold them up to 14 days longer. The [privacy statement](https://github.com/dozwa/queskat/blob/main/docs/PRIVACY.md) has the details.

@@ -25,7 +25,7 @@
 Before anything else the editor asks two things, once (from 0.3.0):
 
 1. **Terms of use and privacy:** read them, set the tick, click **Agree and go on**.
-2. **May the editor say that it is used?** Two ticks, none set for you. **Send nothing** is fine and changes nothing. → [[Privacy|Privacy-and-what-is-sent-where#usage-figures]]
+2. **May the editor say that it is used?** Three ticks (two in 0.3.0), none set for you. **Send nothing** is fine and changes nothing. → [[Privacy|Privacy-and-what-is-sent-where#usage-figures]]
 
 Then the tour begins.
 
