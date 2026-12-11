@@ -21,6 +21,14 @@
 
 > The side panel starts with four tabs: **Ask**, **Experts**, **Sources** and **Log**. **Live review**, **Plan** and **Project** are added under **Settings… → Text and look → Tabs of the side panel**.
 
+## The very first start
+Before anything else the editor asks two things, once (from 0.3.0):
+
+1. **Terms of use and privacy:** read them, set the tick, click **Agree and go on**.
+2. **May the editor say that it is used?** Two ticks, none set for you. **Send nothing** is fine and changes nothing. → [[Privacy|Privacy-and-what-is-sent-where#usage-figures]]
+
+Then the tour begins.
+
 ## Your first ten minutes
 1. **Open** a document, or click **New…**: the dialog asks what to begin (a markdown or LaTeX document, or a project of several files), and for its title and authors.
 2. Go to **Ask** and click **Feedback**.

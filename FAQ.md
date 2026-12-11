@@ -5,7 +5,7 @@ No. It gives feedback, asks and explains. It has no way to change your document.
 That depends on your university, journal or funder. The editor helps you be **transparent**: it logs everything and writes the disclosure. Check your institution's rules. → [[Disclosure|Disclosure]]
 
 **Does my text go to the cloud?**
-Only if you choose a cloud AI, and only when you ask. With a model on your own computer nothing leaves it. → [[Privacy|Privacy-and-what-is-sent-where]]
+Only if you choose a cloud AI, and only when you ask. With a model on your own computer nothing leaves it. Apart from that the editor sends its maker a few usage figures, and only if you agreed when it asked. → [[Privacy|Privacy-and-what-is-sent-where]]
 
 **What does it cost?**
 The editor is free. A cloud AI is paid by usage with your own key; a local model is free.

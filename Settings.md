@@ -45,6 +45,8 @@ Under **Updates**:
 - **Check for updates…** opens the update dialog. → [Installing and updating](Installing#updates)
 - **Ask at each start whether there is a newer version**: untick it and the editor asks GitHub nothing. → [[Privacy|Privacy-and-what-is-sent-where]]
 
+Under **Usage figures** (from 0.3.0): the two consents you gave or did not give at the first start, and the installation's number while one stands. Untick and save to withdraw. → [[Privacy|Privacy-and-what-is-sent-where#usage-figures]]
+
 ## Only for one document
 On **The AI**, **Live review** and **Language** you can tick **Only for *your-file*.md**. Then that document keeps its own choice, for example a local model for a confidential project and Claude for everything else.
 

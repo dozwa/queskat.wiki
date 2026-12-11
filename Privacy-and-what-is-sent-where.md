@@ -2,7 +2,7 @@
 > - When you **ask the AI**: your question and your document go to the AI you chose. Nothing else.
 > - With **a model on your computer**: nothing leaves your computer.
 > - When you **check references**: only DOIs or titles go to crossref.org. None of your text.
-> - The editor sends **nothing about you or how you use it**. API keys stay in your computer's key store.
+> - The editor sends its maker **nothing about how you use it unless you agree**: it asks once, with nothing ticked. API keys stay in your computer's key store.
 
 ## Who gets what
 
@@ -12,6 +12,9 @@
 | Live review is on | The paragraphs you changed | The AI you set up |
 | Check the references | Each reference's DOI, or title, first author and year | crossref.org |
 | Find a reference / export | Search words, citekeys | **Zotero on your own computer** |
+| Each start, **only if you agreed** | A random number of the installation, the version, the kind of system | The maker's server |
+| Closing the editor, **only if you agreed to that too** | The same, plus minutes open, AI requests by kind of provider and model, number of documents, words added | The maker's server |
+| Each start, unless switched off | A request for one file that names the newest version; nothing about you | GitHub |
 | Anything else | Nothing | Nobody |
 
 ## The technical log
@@ -23,7 +26,14 @@ It **never** contains your text, your questions, the AI's answers, file names, a
 - Turn it off or delete it: **Settings… → About → Technical log**.
 
 ## Usage figures
-The editor can ask whether it may tell its maker that it is used: a sign of use at start, and session figures. **Only with your consent**, and it shows exactly what would be sent. In version 0.2.3 this is still **switched off completely**. When it is on, each message is encrypted with a public key built into the editor and padded to a fixed length, so only the maker's server can read it.
+From version 0.3.0 the editor asks once, right after the terms of use: **May the editor say that it is used?** Nobody knows otherwise whether the work on it is worth it.
+
+- **Two separate ticks, none set for you:** a sign of use at each start, and in addition the figures of each session when the editor closes. **Send nothing** is a full answer, and the editor does the same with a no.
+- **Show what would be sent** shows the two messages exactly as they would go out. They never hold your text, your questions, the AI's answers, file names, paths or keys.
+- **Change your mind** at any time under **Settings… → About → Usage figures**. Taking a tick away withdraws that consent; with both gone, the installation's number is deleted from your computer.
+- **To have figures deleted** that were already sent, write to the address in the privacy statement and name the installation's number (About shows it while a consent stands).
+
+Where they go: each message is encrypted on your computer for the maker's server and padded to a fixed length. It travels through Cloudflare's network, which sees your internet address like every server does but cannot read the message, to a server at Hetzner in Germany. The service there keeps no internet address and no time of day. Figures are kept for 365 days; encrypted backups hold them up to 14 days longer. The [privacy statement](https://github.com/dozwa/queskat/blob/main/docs/PRIVACY.md) has the details.
 
 ## Updates
 At each start a released version reads one file on GitHub that names the newest version: a plain request to a fixed address, carrying nothing about you, your system or your documents (GitHub sees your internet address, as every server does). Switch it off under **Settings… → About → Updates**; **Check for updates…** asks at any time. When there is a newer version, the editor says so. Nothing is fetched until you click **Install and restart**: then the new version is downloaded from the project's releases on GitHub and installed only if its signature fits the key built into the editor → [Installing](Installing#updates).
@@ -31,7 +41,7 @@ At each start a released version reads one file on GitHub that names the newest 
 The legal basis is the legitimate interest in learning of fixes (Art. 6(1)(f) GDPR); you object by switching the check off. GitHub may process your internet address in the USA, under the EU-US Data Privacy Framework. The [privacy statement](https://github.com/dozwa/queskat/blob/main/docs/PRIVACY.md) names who is responsible and how to reach him.
 
 ## Terms of use
-The editor has terms of use ([TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md)) beside the privacy statement. Both are still drafts, so 0.2.3 does not ask you to agree. Once they are final, the editor shows them at its first start and goes on when you agree; agreeing is not consent to usage figures, which is asked separately.
+At its first start, and again when the texts change, the editor shows its terms of use and its privacy statement ([TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md)). You tick **I have read the terms of use and the privacy statement, and I agree to the terms of use** and click **Agree and go on**; **Quit the editor** closes it. In short: the editor is free and comes as it is, without warranty. Agreeing is not consent to usage figures; that is the next question, and it is separate.
 
 ## Good to know
 - **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.
