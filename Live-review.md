@@ -23,6 +23,9 @@ In **Settings… → Live review** you set the pace:
 | **Pause before a review** | 20 seconds | 5 – 600 seconds |
 | **Time between two reviews** | 60 seconds | 15 – 3600 seconds |
 | **Reviews in an hour** | 20 | 1 – 120 |
+| **Hints from one review** | 3 | 1 – 10 |
+
+**Hints from one review** is a ceiling the AI is told, together with the request to choose the hints that matter most. If it sends more all the same, you see them all.
 
 Tick **Only for *your-file*.md** to use a different pace for one document.
 
