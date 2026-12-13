@@ -53,6 +53,17 @@ The editor **never** attaches a log by itself. It always asks.
 ## Closing with unsaved changes
 Closing the window or quitting (also with **Cmd+Q**) while the text has unsaved changes asks first: **Save**, **Don't save** or **Cancel**.
 
+## When the editor or the computer stops (from 0.3.2)
+While a document has unsaved changes, the editor keeps its text aside every five seconds: on your computer only, in the editor's own settings folder, never beside the document.
+
+If the editor or the computer stops before you save, a red band says so the next time you open the document. What you see then is the file as it was last saved.
+
+- **Compare…** shows what taking the text back would change.
+- **Take it back** puts the unsaved text into the window. The file stays as it is until you save.
+- **Drop it** removes the kept text. It cannot be brought back.
+
+The kept text is removed when you save, and when you close and choose **Don't save**.
+
 ## Good to know
 - **Back up** the `.queskat` folder. Without it your disclosure cannot be rebuilt.
 - **Git or cloud folders:** the log contains your questions and the AI's answers. Decide whether you want that shared. In a git repository the editor asks you once → [[Syncing with git|Syncing-with-git]].
@@ -63,7 +74,7 @@ Closing the window or quitting (also with **Cmd+Q**) while the text has unsaved 
 
 - The log is JSON Lines, one file per month: `ai-log/YYYY-MM.jsonl`. It uses the same format as the CoWriting plugin for Claude Code.
 - Also in the sidecar: `doc.json` (to recognise a renamed document), `place.json`, `check.json` (last plan check), `verify.json` (last reference check), `export/references.json`.
-- Per-document settings: `projects/<file>-<fingerprint>/` next to `settings.json`, with `party.md` (briefs), `party/<id>.md` (your experts), `prompts/<id>.md` (reworded experts), `scope.md` (the plan), `project.json` (linked files, per-document settings), `linked/` (text read from Word and PDF files).
+- Per-document settings: `projects/<file>-<fingerprint>/` next to `settings.json`, with `party.md` (briefs), `party/<id>.md` (your experts), `prompts/<id>.md` (reworded experts), `scope.md` (the plan), `project.json` (linked files, per-document settings), `unsaved.txt` (text not yet saved, only while there is some), `linked/` (text read from Word and PDF files).
 </details>
 
 **See also:** [[The AI log|The-AI-log]] · [[Privacy|Privacy-and-what-is-sent-where]]

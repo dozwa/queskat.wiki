@@ -15,6 +15,7 @@
 | New… (document or project) | Mod+N |
 | Export to PDF or Word | Mod+E |
 | Go to the question field | Mod+J |
+| Outline: the document's headings | Mod+Shift+O |
 | Settings | Mod+, |
 
 **How the text is shown**

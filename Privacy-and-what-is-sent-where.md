@@ -11,7 +11,7 @@
 | You ask, or an expert reviews | Your question + the document (+ briefs, background files) | The AI you set up |
 | Live review is on | The paragraphs you changed | The AI you set up |
 | Check the references | Each reference's DOI, or title, first author and year | crossref.org |
-| Find a reference / export | Search words, citekeys | **Zotero on your own computer** |
+| Find a reference / a key proposed while typing / export | Search words, citekeys | **Zotero on your own computer** |
 | Each start, **only if you agreed** | A random number of the installation, the version, the kind of system | The maker's server |
 | Closing the editor, **only if you agreed to that too** | The same, plus minutes open, AI requests by kind of provider and model, number of documents, words added | The maker's server |
 | Closing the editor, **only if you agreed to that as well** (from 0.3.1) | How often each of the editor's functions was used, by the editor's own names for them | The maker's server |
@@ -49,6 +49,7 @@ At its first start, and again when the texts change, the editor shows its terms 
 
 ## Good to know
 - **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.
+- **Text you have not saved yet** is kept aside on your computer while you write (from 0.3.2), in the editor's settings folder. It is sent nowhere and removed when you save → [[Files and folders|Files-and-folders]].
 - Your **AI log** contains your questions and the answers. It stays next to your document. Think about it before you share that folder.
 - The editor does **not** check your text or prompts for personal data. Don't paste patient names into a question to a cloud AI.
 - Full privacy statement: [PRIVACY.md](https://github.com/dozwa/queskat/blob/main/docs/PRIVACY.md) · [DATENSCHUTZ.md](https://github.com/dozwa/queskat/blob/main/docs/DATENSCHUTZ.md)

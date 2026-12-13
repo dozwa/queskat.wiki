@@ -86,7 +86,8 @@ Use the **Picture** button, paste a picture from the clipboard, or drop files on
 ## Words, headings and sources
 
 - **Words** are counted the way `texcount` counts them, and with it Overleaf: headings, captions and footnotes count; the preamble, comments, mathematics, keys and commands do not.
-- **Headings** are `\section` and its kin. The count in detail lists the sections with their words.
+- **Headings** are `\section` and its kin. The count in detail lists the sections with their words, and **Outline** in the top bar (Cmd/Ctrl+Shift+O, from 0.3.2) lists them to click.
+- **Keys are proposed** while you type one inside `\cite{…}` and its natbib and biblatex forms (from 0.3.2) → [[Sources and citations|Sources-and-citations]].
 - The **Sources** tab reads `\cite` and its natbib and biblatex forms, the files named by `\bibliography` and `\addbibresource`, and the entries of a `thebibliography`. A source is cited with `\cite{key}`.
 - The reference style is the one your document names itself. There is nothing to choose in the editor.
 

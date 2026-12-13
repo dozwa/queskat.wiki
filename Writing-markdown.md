@@ -50,6 +50,9 @@ Select text first and the button puts the marks around it. With nothing selected
 ## Comment out
 **Comment out** puts `<!-- -->` around the selection or the line: a sentence you are unsure about, a note to yourself. It stays in the file but is not counted, not exported and skipped by live review. When you ask the AI, it reads comments too, and the log records that.
 
+## Outline (from 0.3.2)
+**Outline** in the top bar (Cmd/Ctrl+Shift+O) lists the document's headings by their levels and marks the section the cursor is in. Click a heading to go there. Only headings that begin with `#` are listed, not those underlined with `===` or `---`.
+
 ## Words and characters
 The top bar counts words and characters (with spaces; a click shows the count without). Front matter, code, comments, citation keys and marks are not counted. **Select text** and the bar counts the selection instead: that is how you check an abstract against its limit.
 

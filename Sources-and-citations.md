@@ -1,6 +1,7 @@
 > **TL;DR**
 > - Cite with a key in square brackets: `[@smith2020]`. The **Citation** button writes it.
 > - Use **Zotero** (with Better BibTeX), or a bibliography file (BibTeX, CSL JSON, RIS, PubMed).
+> - Type `[@` and the editor proposes your keys (from 0.3.2).
 > - The **Sources** tab (Cmd/Ctrl+5) finds references and puts in the key with **Cite**.
 > - **Check the references** looks up every DOI at Crossref. No AI involved.
 
@@ -20,6 +21,14 @@ The editor reads these files and **never changes them**. It also names keys your
 4. Click **Cite** next to the hit. `[@key]` appears in your text.
 
 Citation forms: `[@smith2020]` · `[@smith2020, p. 12]` · `[@smith2020; @lee2019]`
+
+## Keys proposed while you type (from 0.3.2)
+Type `[@` and the first letters of a key, an author or a word of the title. A list at the cursor shows the keys that fit, each with its authors, year and title.
+
+- **Arrow keys** choose, **Enter** writes the key, **Esc** closes the list.
+- The sources of your document's own bibliography files come first, then those of Zotero (if it runs, with Better BibTeX).
+- In LaTeX the list comes inside `\cite{…}` and its natbib and biblatex forms, also after a comma.
+- Nothing is proposed elsewhere: an `@` in an e-mail address brings no list.
 
 ## Check the references
 Click **Check … references**. Each reference gets a verdict:
