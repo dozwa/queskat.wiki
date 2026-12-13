@@ -5,6 +5,8 @@
 > **New name.** This app was called **CoWriting Editor** up to alpha 0.1.0. QuesKat takes over
 > everything an earlier version kept (it copies, never moves).
 
+> **New in 0.3.3:** an export of a [[whole project|Projects-of-several-files#the-whole-project-as-one]] begins every file on a new page, and the [[list of references|Exporting-to-PDF-and-Word#the-list-of-references]] has a heading.
+
 > **New in 0.3.2:** text you had not saved [[survives a crash|Files-and-folders#when-the-editor-or-the-computer-stops-from-032]], **Outline** lists the document's headings to click, and [[citation keys are proposed|Sources-and-citations#keys-proposed-while-you-type-from-032]] while you type one.
 
 > **New in 0.3.0 and 0.3.1:** at its first start the editor asks you to agree to its terms of use and, separately and freely, [[whether it may send its maker usage figures|Privacy-and-what-is-sent-where#usage-figures]]. **New in 0.2.6:** "New…" begins a [[LaTeX document or project|Writing-LaTeX]], the editor looks for LaTeX on your computer and shows hints on a LaTeX text.
@@ -53,4 +55,4 @@ flowchart LR
 3. **Honest disclosure.** The editor writes the statement of your AI use from that log.
 
 > [!NOTE]
-> This is an **alpha** (version 0.3.2): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
+> This is an **alpha** (version 0.3.3): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].

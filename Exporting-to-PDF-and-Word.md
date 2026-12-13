@@ -21,6 +21,14 @@
 
 Keys found nowhere are listed after the export and stay in the text as you typed them.
 
+## The list of references
+It stands at the end of the export. From 0.3.3 it has a heading: **References**, or **Literaturverzeichnis** when the manuscript's language is German ([[Settings… → Language|Languages]]).
+
+Want it otherwise? The editor adds nothing when you have seen to it yourself:
+- **Your own heading:** end the text with it, for example `# Sources`. The list follows under it.
+- **Another place:** put `::: {#refs}` and `:::` on two lines where the list should stand.
+- **Another title, or no list:** set `reference-section-title: Works cited` or `suppress-bibliography: true` in the front matter.
+
 ## Make it yours
 
 | What | How |
