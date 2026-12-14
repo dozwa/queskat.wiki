@@ -33,7 +33,7 @@ Every file in its order with its words, the words its own plan sets, how far tha
 For a file of a project, **Export…** and **Disclosure…** ask **Of**: this document, or the whole project.
 
 - **Export of the whole:** all files in the project's order as one PDF or Word file, beside the project's file. Title, authors, date and abstract come from the project's **title page** (below). Headings stay at the level you wrote them. From 0.3.3 every file begins on a new page, and the list of references follows the last one on a page of its own, under a heading. Footnotes named alike in several chapters (`[^1]`) stay apart; pictures are found from the folder of the file that names them.
-- **Disclosure of the whole:** made of the AI logs of all files, names the project and its files. Each file still has its own as well.
+- **Disclosure of the whole:** made of the AI logs of all files, names the project and its files. For every exchange it says which file it belongs to. Each file still has its own as well.
 
 ## The title page of the project
 **Project** tab → **Title, authors and abstract…** takes a title, a subtitle, the authors (one per line), a date and an abstract once for the whole project. They are kept in the project's file.

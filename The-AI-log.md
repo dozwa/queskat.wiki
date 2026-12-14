@@ -33,6 +33,8 @@ With a statement you can keep the chat or file it rests on: **Add a chat or file
 
 Everything goes to `.queskat/<file>/external/` and travels with the document. The log names each file with its size and SHA-256 checksum, which shows the file is unchanged since you kept it, not that the chat took place as it says. A kept chat can be classified like an answer (used, changed, not used, only informed). **Also write the appendix of AI use outside the editor** in the disclosure prints the chats in full. Passages from a kept chat that you paste into your text are found like the editor's own AI text. The AI you ask in the editor is not given these files.
 
+In the [[disclosure|Disclosure]] a statement is a row in the table of purposes, and the exchanges of a kept chat are listed one by one beside the editor's own.
+
 ## Good to know
 - The log is a folder next to your document: `.queskat/<your file>/ai-log/`. → [[Files and folders|Files-and-folders]]
 - It stays with the document. Use **Move…** to rename or move, and the log goes along.
