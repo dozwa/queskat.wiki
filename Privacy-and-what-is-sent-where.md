@@ -48,7 +48,8 @@ The legal basis is the legitimate interest in learning of fixes (Art. 6(1)(f) GD
 At its first start, and again when the texts change, the editor shows its terms of use and its privacy statement ([TERMS.md](https://github.com/dozwa/queskat/blob/main/docs/TERMS.md) · [NUTZUNGSBEDINGUNGEN.md](https://github.com/dozwa/queskat/blob/main/docs/NUTZUNGSBEDINGUNGEN.md)). You tick **I have read the terms of use and the privacy statement, and I agree to the terms of use** and click **Agree and go on**; **Quit the editor** closes it. In short: the editor is free and comes as it is, without warranty. Agreeing is not consent to usage figures; that is the next question, and it is separate.
 
 ## Good to know
-- **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file.
+- **API keys** are kept in your system's key store (Keychain, Credential Manager), never in a file. From 0.3.4 each key goes only to the address it was given for.
+- **Encrypted on the way** (from 0.3.4): the editor sends nothing unencrypted through the internet. Only a server on your computer or in your own network can be reached without encryption, and the settings say so → [[Setting up the AI|Setting-up-the-AI#which-addresses-work-from-034]].
 - **Text you have not saved yet** is kept aside on your computer while you write (from 0.3.2), in the editor's settings folder. It is sent nowhere and removed when you save → [[Files and folders|Files-and-folders]].
 - Your **AI log** contains your questions and the answers. It stays next to your document. Think about it before you share that folder.
 - The editor does **not** check your text or prompts for personal data. Don't paste patient names into a question to a cloud AI.

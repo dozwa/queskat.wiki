@@ -50,6 +50,8 @@ The folder appears the first time you ask the AI. Your **experts, briefs, plan a
 
 The editor **never** attaches a log by itself. It always asks.
 
+**Move…** cannot change only upper and lower case in a name (`thesis.md` to `Thesis.md`) on a Mac or on Windows: for the computer that is the same file. Close the document, rename it in the Finder or Explorer, and open it again.
+
 ## Closing with unsaved changes
 Closing the window or quitting (also with **Cmd+Q**) while the text has unsaved changes asks first: **Save**, **Don't save** or **Cancel**.
 
@@ -63,6 +65,16 @@ If the editor or the computer stops before you save, a red band says so the next
 - **Drop it** removes the kept text. It cannot be brought back.
 
 The kept text is removed when you save, and when you close and choose **Don't save**.
+
+The same happens when a **save is cut off halfway**, by a crash, a power cut or a full disk (from 0.3.4): the whole text was kept aside first and is offered the next time.
+
+### When the document cannot be opened (from 0.3.4)
+Sometimes the file itself is the problem: its drive is not connected, its folder was moved, or another program wrote it in a form the editor cannot read. If unsaved text is kept for it, the editor says so below the error.
+
+- **Save it as a file…** writes the kept text to a new file and opens it. The old file is not touched.
+- **Dismiss** hides the message. The text stays kept, and is offered again when you open the document.
+
+The new file begins an AI log of its own. The earlier log stays with the old document, so keep that folder for your disclosure.
 
 ## Good to know
 - **Back up** the `.queskat` folder. Without it your disclosure cannot be rebuilt.

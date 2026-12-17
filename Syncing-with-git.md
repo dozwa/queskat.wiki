@@ -3,8 +3,25 @@
 > - The editor uses the **git on your computer**, with its sign-in. It keeps no passwords or tokens.
 > - **Nothing is forced**, stashed or rebased. Where both sides changed the same lines, you choose.
 > - You decide what happens to the editor's own files (`.queskat/`) in the repository.
+> - If a repository brings **programs of its own**, the editor asks before git runs them.
 
 New in alpha 0.2.3. It works for markdown and LaTeX, with any server (GitHub, GitLab, your own) or none.
+
+## "Do you trust this repository?" (from 0.3.4)
+
+A repository can name programs in its settings, or bring **hooks** (small programs git runs at a commit or a pull). That is usual where you or your group set them up. But in a folder **someone sent you**, such a program could do anything on your computer that you can.
+
+So the editor looks first, without running anything. If it finds such programs, it lists them and asks:
+
+| Answer | What it means |
+|---|---|
+| **Trust this repository** | git works here as usual. You are asked again only if the programs change |
+| **Leave git off here** | The editor runs no git in this repository |
+| **Not now** | The same for now; you are asked again when the document is opened |
+
+You can write and save in any case. To answer later, or to change a no, click **Sync…**.
+
+Not asked about: programs you set up for your whole computer, such as Git LFS. Most repositories name none, and then there is no question. Your answer is kept on your computer only.
 
 ## The first time: the editor's own files
 
@@ -18,6 +35,8 @@ When you open a document in a repository for the first time, the editor asks wha
 
 **Not now** asks again when the document is opened. You can change the answer later in the Sync dialog (**Change…**).
 
+A `.gitignore` that is not written as UTF-8 is left as it is, and the editor says so. Save it as UTF-8, or add the lines yourself.
+
 ## Commit
 
 1. Click **Sync…**. The button shows what waits: *"2 changed · ↑1 · ↓3"*.
@@ -27,6 +46,7 @@ When you open a document in a repository for the first time, the editor asks wha
 - A commit takes the ticked files and nothing else. What you staged outside the editor stays as it is.
 - Files LaTeX makes while building, and the PDF built from a `.tex`, are never offered.
 - If you asked the AI about the document since its last commit, the editor adds a line to the message that says so: *"AI use: 3 requests to the AI about this document since its last commit, recorded in the QuesKat log."*
+- **Takes too long?** A hook or a signature can hold a commit. **Stop** ends it, as it ends a pull or a push (from 0.3.4).
 
 ## Pull and push
 

@@ -18,6 +18,9 @@ So that this is no way around the record:
 - Text from an answer that was set aside is still found as the AI's when it comes into the document. → [[AI text in your document|AI-text-in-your-document]]
 - The disclosure lists every restoring with its two moments.
 
+## If the file was changed outside the editor
+When a sync, a pull or another program changed the file while it was open, **Restore** is refused (from 0.3.4), so that nothing is written over unseen. Close the dialog, choose in the red band which text stays, and restore then.
+
 ## What does not go back
 The AI's notes, the plan, the hints ticked off, the last reference check and pictures.
 

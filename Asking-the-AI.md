@@ -29,6 +29,7 @@
 
 ## Good to know
 
+- **Opening another document** while an answer is coming in stops it. What had arrived stays in the log of the document you asked in.
 - **A part only:** an expert or a ready-made request can review **a part** of the document, what is selected or sections by their headings → [[Reports of the experts|Reports-of-the-experts#reviewing-a-part-of-the-document]].
 - **Line references:** the AI names lines ("line 14"). Click them to jump there. Turn on **Line numbers** in the footer to see them.
 - **What is sent:** your question and the document. Nothing else.

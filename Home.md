@@ -5,6 +5,8 @@
 > **New name.** This app was called **CoWriting Editor** up to alpha 0.1.0. QuesKat takes over
 > everything an earlier version kept (it copies, never moves).
 
+> **New in 0.3.4:** the [[disclosure|Disclosure]] names the part of the text an exchange was about and has a short form for journals; an [[API key belongs to its address|Setting-up-the-AI#your-key-belongs-to-its-address-from-034]]; the editor [[asks before git runs a repository's programs|Syncing-with-git#do-you-trust-this-repository-from-034]]; and unsaved text is offered [[even when its document cannot be opened|Files-and-folders#when-the-document-cannot-be-opened-from-034]].
+
 > **New in 0.3.3:** an export of a [[whole project|Projects-of-several-files#the-whole-project-as-one]] begins every file on a new page, and the [[list of references|Exporting-to-PDF-and-Word#the-list-of-references]] has a heading.
 
 > **New in 0.3.2:** text you had not saved [[survives a crash|Files-and-folders#when-the-editor-or-the-computer-stops-from-032]], **Outline** lists the document's headings to click, and [[citation keys are proposed|Sources-and-citations#keys-proposed-while-you-type-from-032]] while you type one.
@@ -55,4 +57,4 @@ flowchart LR
 3. **Honest disclosure.** The editor writes the statement of your AI use from that log.
 
 > [!NOTE]
-> This is an **alpha** (version 0.3.3): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
+> This is an **alpha** (version 0.3.4): an early version. Things can be missing or break. Keep copies of what matters, and [[report bugs|Troubleshooting-and-bug-reports]].
